@@ -1,11 +1,11 @@
 {
   "date": "2026-12-19",
   "calls": {
-    "triage": 3,
-    "enrich": 28,
-    "article": 20
+    "triage": 4,
+    "enrich": 35,
+    "article": 25
   },
   "byModel": {
-    "groq/openai/gpt-oss-120b": 51
+    "groq/openai/gpt-oss-120b": 64
   }
 }
