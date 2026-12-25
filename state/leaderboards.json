@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "v": 2,
   "boards": {
     "arena:text": [
@@ -7,9 +7,9 @@
         "open": false,
         "org": "openai",
         "name": "GPT-6.3 Astra (Max)",
-        "value": 1547,
+        "value": 1548,
         "ci": 10,
-        "note": "5008 votos"
+        "note": "5305 votos"
       },
       {
         "open": false,
@@ -17,7 +17,7 @@
         "name": "Gemini 4 Carbon (High)",
         "value": 1539,
         "ci": 6,
-        "note": "12857 votos"
+        "note": "13775 votos"
       },
       {
         "open": false,
@@ -25,15 +25,15 @@
         "name": "Gemini 4 Argon (High)",
         "value": 1531,
         "ci": 5,
-        "note": "44426 votos"
+        "note": "44301 votos"
       },
       {
         "open": false,
         "org": "google",
         "name": "Gemini 4 Neon (xHigh)",
-        "value": 1524,
+        "value": 1527,
         "ci": 6,
-        "note": "14782 votos"
+        "note": "15732 votos"
       },
       {
         "open": false,
@@ -41,7 +41,7 @@
         "name": "Claude Fable 5.1 (Max)",
         "value": 1511,
         "ci": 5,
-        "note": "27422 votos"
+        "note": "27750 votos"
       },
       {
         "open": false,
@@ -49,15 +49,15 @@
         "name": "Claude Opus 5.5 (High)",
         "value": 1510,
         "ci": 5,
-        "note": "24612 votos"
+        "note": "24972 votos"
       },
       {
         "open": false,
         "org": "google",
         "name": "Gemini 4 Hydrogen (xHigh)",
-        "value": 1507,
+        "value": 1506,
         "ci": 6,
-        "note": "13898 votos"
+        "note": "14901 votos"
       },
       {
         "open": false,
@@ -65,7 +65,7 @@
         "name": "Claude Opus 5 (Max)",
         "value": 1506,
         "ci": 5,
-        "note": "35301 votos"
+        "note": "35262 votos"
       },
       {
         "open": false,
@@ -73,7 +73,7 @@
         "name": "Muse Wonder (Max)",
         "value": 1505,
         "ci": 5,
-        "note": "25614 votos"
+        "note": "26526 votos"
       },
       {
         "open": false,
@@ -81,7 +81,7 @@
         "name": "Gemini Helium (xHigh)",
         "value": 1504,
         "ci": 10,
-        "note": "5576 votos"
+        "note": "5525 votos"
       },
       {
         "open": false,
@@ -89,23 +89,23 @@
         "name": "Claude Opus 5 (High)",
         "value": 1502,
         "ci": 4,
-        "note": "72762 votos"
+        "note": "72699 votos"
       },
       {
         "open": false,
         "org": "anthropic",
         "name": "Claude Opus 4.6 (High)",
-        "value": 1501,
+        "value": 1502,
         "ci": 3,
-        "note": "83673 votos"
+        "note": "83645 votos"
       },
       {
         "open": false,
         "org": "google",
         "name": "Gemini 3.8 Flash (High)",
-        "value": 1500,
+        "value": 1501,
         "ci": 4,
-        "note": "116289 votos"
+        "note": "124009 votos"
       },
       {
         "open": false,
@@ -113,7 +113,7 @@
         "name": "Claude Opus 4.6",
         "value": 1497,
         "ci": 3,
-        "note": "88456 votos"
+        "note": "88445 votos"
       },
       {
         "open": false,
@@ -121,7 +121,7 @@
         "name": "Muse Spark 1.3 (Max)",
         "value": 1493,
         "ci": 4,
-        "note": "39576 votos"
+        "note": "40468 votos"
       },
       {
         "open": true,
@@ -129,7 +129,7 @@
         "name": "MiMo-V2.6-Pro",
         "value": 1492,
         "ci": 9,
-        "note": "4024 votos"
+        "note": "4025 votos"
       },
       {
         "open": false,
@@ -137,7 +137,7 @@
         "name": "Claude Fable 5 (High)",
         "value": 1492,
         "ci": 4,
-        "note": "44974 votos"
+        "note": "44934 votos"
       },
       {
         "open": false,
@@ -145,7 +145,7 @@
         "name": "Claude Opus 4.7 (High)",
         "value": 1490,
         "ci": 4,
-        "note": "63708 votos"
+        "note": "63704 votos"
       },
       {
         "open": false,
@@ -153,15 +153,15 @@
         "name": "Gemini 3.7 Flash (High)",
         "value": 1490,
         "ci": 5,
-        "note": "32798 votos"
+        "note": "32750 votos"
       },
       {
         "open": false,
         "org": "alibaba",
         "name": "Qwen3.8-Max",
-        "value": 1486,
+        "value": 1487,
         "ci": 4,
-        "note": "49666 votos"
+        "note": "50572 votos"
       },
       {
         "open": false,
@@ -169,7 +169,7 @@
         "name": "Muse Spark 1.2 (xHigh)",
         "value": 1484,
         "ci": 5,
-        "note": "24922 votos"
+        "note": "25359 votos"
       },
       {
         "open": false,
@@ -177,7 +177,7 @@
         "name": "Claude Opus 4.7",
         "value": 1483,
         "ci": 4,
-        "note": "64721 votos"
+        "note": "64726 votos"
       },
       {
         "open": false,
@@ -185,7 +185,7 @@
         "name": "Gemini 3.5 Flash (High)",
         "value": 1483,
         "ci": 4,
-        "note": "47068 votos"
+        "note": "47049 votos"
       },
       {
         "open": false,
@@ -193,7 +193,7 @@
         "name": "Gemini 3.1 Pro Preview",
         "value": 1480,
         "ci": 3,
-        "note": "131109 votos"
+        "note": "131016 votos"
       },
       {
         "open": false,
@@ -201,7 +201,7 @@
         "name": "Claude Fable 5.2 (Max)",
         "value": 1480,
         "ci": 7,
-        "note": "10635 votos"
+        "note": "11005 votos"
       },
       {
         "open": false,
@@ -209,7 +209,15 @@
         "name": "Gemini 3 Pro",
         "value": 1480,
         "ci": 4,
-        "note": "41706 votos"
+        "note": "41695 votos"
+      },
+      {
+        "open": false,
+        "org": "google",
+        "name": "Gemini 3.6 Flash (High)",
+        "value": 1480,
+        "ci": 4,
+        "note": "34959 votos"
       },
       {
         "open": false,
@@ -217,15 +225,7 @@
         "name": "Muse Spark 1.1",
         "value": 1479,
         "ci": 4,
-        "note": "45039 votos"
-      },
-      {
-        "open": false,
-        "org": "google",
-        "name": "Gemini 3.6 Flash (High)",
-        "value": 1479,
-        "ci": 4,
-        "note": "34996 votos"
+        "note": "44981 votos"
       },
       {
         "open": false,
@@ -233,15 +233,23 @@
         "name": "Gemini 3.5 Flash (Medium)",
         "value": 1478,
         "ci": 4,
-        "note": "45854 votos"
+        "note": "45804 votos"
       },
       {
         "open": true,
         "org": "zai",
         "name": "GLM-5.3 (Max)",
-        "value": 1477,
+        "value": 1476,
         "ci": 4,
-        "note": "43393 votos"
+        "note": "44214 votos"
+      },
+      {
+        "open": true,
+        "org": "moonshot",
+        "name": "Kimi K3 (Max)",
+        "value": 1475,
+        "ci": 4,
+        "note": "53361 votos"
       },
       {
         "open": false,
@@ -252,28 +260,12 @@
         "note": "13914 votos"
       },
       {
-        "open": true,
-        "org": "moonshot",
-        "name": "Kimi K3 (Max)",
-        "value": 1475,
-        "ci": 4,
-        "note": "52544 votos"
-      },
-      {
         "open": false,
         "org": "alibaba",
         "name": "Qwen3.7-Max-Preview",
-        "value": 1475,
+        "value": 1474,
         "ci": 10,
         "note": "3877 votos"
-      },
-      {
-        "open": false,
-        "org": "openai",
-        "name": "GPT-5.5 (High)",
-        "value": 1471,
-        "ci": 4,
-        "note": "67675 votos"
       },
       {
         "open": false,
@@ -281,15 +273,15 @@
         "name": "Qwen3.5-Max-Preview",
         "value": 1471,
         "ci": 5,
-        "note": "22280 votos"
+        "note": "22275 votos"
       },
       {
         "open": false,
-        "org": "anthropic",
-        "name": "Claude Sonnet 5.5 (xHigh)",
-        "value": 1470,
-        "ci": 5,
-        "note": "23275 votos"
+        "org": "openai",
+        "name": "GPT-5.5 (High)",
+        "value": 1471,
+        "ci": 4,
+        "note": "67650 votos"
       },
       {
         "open": true,
@@ -297,7 +289,7 @@
         "name": "GLM-5.3-Flash",
         "value": 1470,
         "ci": 4,
-        "note": "75222 votos"
+        "note": "78357 votos"
       },
       {
         "open": true,
@@ -305,7 +297,15 @@
         "name": "GLM-5.2 (Max)",
         "value": 1470,
         "ci": 4,
-        "note": "53541 votos"
+        "note": "53502 votos"
+      },
+      {
+        "open": false,
+        "org": "anthropic",
+        "name": "Claude Sonnet 5.5 (xHigh)",
+        "value": 1470,
+        "ci": 5,
+        "note": "23629 votos"
       },
       {
         "open": false,
@@ -313,7 +313,7 @@
         "name": "GPT-5.4 (High)",
         "value": 1469,
         "ci": 4,
-        "note": "63624 votos"
+        "note": "63588 votos"
       },
       {
         "open": false,
@@ -321,7 +321,7 @@
         "name": "ERNIE 5.1",
         "value": 1468,
         "ci": 5,
-        "note": "38754 votos"
+        "note": "38749 votos"
       },
       {
         "open": false,
@@ -329,7 +329,7 @@
         "name": "GPT-5.5",
         "value": 1466,
         "ci": 4,
-        "note": "69270 votos"
+        "note": "69244 votos"
       },
       {
         "open": false,
@@ -337,15 +337,15 @@
         "name": "Gemini 3 Flash",
         "value": 1466,
         "ci": 4,
-        "note": "31050 votos"
+        "note": "31037 votos"
       },
       {
         "open": false,
         "org": "meta",
         "name": "Muse Ember 1.0 (Max)",
-        "value": 1465,
+        "value": 1466,
         "ci": 6,
-        "note": "14256 votos"
+        "note": "15270 votos"
       },
       {
         "open": true,
@@ -353,7 +353,7 @@
         "name": "MiMo-V2.5-Pro",
         "value": 1464,
         "ci": 4,
-        "note": "76047 votos"
+        "note": "75993 votos"
       },
       {
         "open": true,
@@ -361,7 +361,7 @@
         "name": "GLM-5.1",
         "value": 1463,
         "ci": 4,
-        "note": "66401 votos"
+        "note": "66360 votos"
       },
       {
         "open": false,
@@ -369,15 +369,7 @@
         "name": "Claude Opus 4.8 (High)",
         "value": 1462,
         "ci": 4,
-        "note": "62571 votos"
-      },
-      {
-        "open": true,
-        "org": "moonshot",
-        "name": "Kimi K3.1 Pro (Max)",
-        "value": 1461,
-        "ci": 6,
-        "note": "14511 votos"
+        "note": "62540 votos"
       },
       {
         "open": false,
@@ -385,7 +377,7 @@
         "name": "Claude Sonnet 4.6",
         "value": 1458,
         "ci": 4,
-        "note": "69492 votos"
+        "note": "69494 votos"
       },
       {
         "open": false,
@@ -393,7 +385,7 @@
         "name": "Gemini 2.5 Pro",
         "value": 1458,
         "ci": 2,
-        "note": "124424 votos"
+        "note": "124409 votos"
       },
       {
         "open": false,
@@ -401,7 +393,15 @@
         "name": "GPT-5.6 Sol (xHigh)",
         "value": 1457,
         "ci": 4,
-        "note": "43463 votos"
+        "note": "43370 votos"
+      },
+      {
+        "open": true,
+        "org": "moonshot",
+        "name": "Kimi K3.1 Pro (Max)",
+        "value": 1457,
+        "ci": 6,
+        "note": "15305 votos"
       },
       {
         "open": true,
@@ -409,7 +409,15 @@
         "name": "Kimi K2.6",
         "value": 1456,
         "ci": 4,
-        "note": "39284 votos"
+        "note": "39278 votos"
+      },
+      {
+        "open": false,
+        "org": "moonshot",
+        "name": "Kimi K3.2 Flash (Max)",
+        "value": 1454,
+        "ci": 15,
+        "note": "1715 votos"
       },
       {
         "open": false,
@@ -417,7 +425,7 @@
         "name": "Qwen3.7-Plus",
         "value": 1454,
         "ci": 4,
-        "note": "40941 votos"
+        "note": "40897 votos"
       },
       {
         "open": false,
@@ -425,7 +433,7 @@
         "name": "Claude Opus 4.8",
         "value": 1453,
         "ci": 4,
-        "note": "63541 votos"
+        "note": "63491 votos"
       },
       {
         "open": false,
@@ -433,7 +441,7 @@
         "name": "GPT-5.4",
         "value": 1452,
         "ci": 4,
-        "note": "66639 votos"
+        "note": "66624 votos"
       },
       {
         "open": true,
@@ -441,7 +449,15 @@
         "name": "DeepSeek-V4-Pro",
         "value": 1452,
         "ci": 4,
-        "note": "56385 votos"
+        "note": "56377 votos"
+      },
+      {
+        "open": true,
+        "org": "xiaomi",
+        "name": "MiMo-V2.6-Flash",
+        "value": 1452,
+        "ci": 4,
+        "note": "52955 votos"
       },
       {
         "open": false,
@@ -449,7 +465,7 @@
         "name": "Grok 4.20 Beta (Reasoning, 0309)",
         "value": 1452,
         "ci": 4,
-        "note": "65163 votos"
+        "note": "65125 votos"
       },
       {
         "open": false,
@@ -457,15 +473,7 @@
         "name": "Grok 4.20 Multi-Agent Beta (0309)",
         "value": 1451,
         "ci": 4,
-        "note": "63771 votos"
-      },
-      {
-        "open": true,
-        "org": "xiaomi",
-        "name": "MiMo-V2.6-Flash",
-        "value": 1451,
-        "ci": 4,
-        "note": "49539 votos"
+        "note": "63735 votos"
       },
       {
         "open": false,
@@ -473,7 +481,7 @@
         "name": "Claude Opus 4.5 (20251101)",
         "value": 1451,
         "ci": 3,
-        "note": "71948 votos"
+        "note": "71936 votos"
       },
       {
         "open": false,
@@ -481,7 +489,7 @@
         "name": "GPT-5.6 Terra (xHigh)",
         "value": 1449,
         "ci": 4,
-        "note": "48203 votos"
+        "note": "48139 votos"
       },
       {
         "open": false,
@@ -489,7 +497,7 @@
         "name": "amazon-nova-experimental-chat (26-02-10)",
         "value": 1449,
         "ci": 10,
-        "note": "3493 votos"
+        "note": "3490 votos"
       },
       {
         "open": false,
@@ -497,7 +505,7 @@
         "name": "Dola Seed 2.0 Pro",
         "value": 1449,
         "ci": 3,
-        "note": "77611 votos"
+        "note": "77597 votos"
       },
       {
         "open": false,
@@ -505,7 +513,7 @@
         "name": "Claude Opus 4.5 (High, 32K, 20251101)",
         "value": 1448,
         "ci": 4,
-        "note": "37158 votos"
+        "note": "37148 votos"
       },
       {
         "open": false,
@@ -513,7 +521,7 @@
         "name": "Grok 4.5",
         "value": 1448,
         "ci": 4,
-        "note": "38726 votos"
+        "note": "38685 votos"
       },
       {
         "open": false,
@@ -521,15 +529,7 @@
         "name": "Qwen3.6-Max-Preview",
         "value": 1446,
         "ci": 8,
-        "note": "5345 votos"
-      },
-      {
-        "open": true,
-        "org": "zai",
-        "name": "GLM-5",
-        "value": 1446,
-        "ci": 4,
-        "note": "28866 votos"
+        "note": "5355 votos"
       },
       {
         "open": false,
@@ -537,31 +537,23 @@
         "name": "GPT-6.1 Sol (Max)",
         "value": 1446,
         "ci": 5,
-        "note": "21719 votos"
+        "note": "21801 votos"
+      },
+      {
+        "open": true,
+        "org": "zai",
+        "name": "GLM-5",
+        "value": 1446,
+        "ci": 4,
+        "note": "28858 votos"
       },
       {
         "open": true,
         "org": "nvidia",
         "name": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)",
-        "value": 1446,
+        "value": 1445,
         "ci": 7,
-        "note": "11320 votos"
-      },
-      {
-        "open": false,
-        "org": "minimax",
-        "name": "MiniMax-M4",
-        "value": 1445,
-        "ci": 10,
-        "note": "4149 votos"
-      },
-      {
-        "open": false,
-        "org": "xai",
-        "name": "Grok 4.20 Beta 1",
-        "value": 1445,
-        "ci": 5,
-        "note": "27475 votos"
+        "note": "11313 votos"
       },
       {
         "open": true,
@@ -569,7 +561,7 @@
         "name": "DeepSeek-V4-Pro Preview (High)",
         "value": 1445,
         "ci": 4,
-        "note": "53822 votos"
+        "note": "53807 votos"
       },
       {
         "open": true,
@@ -577,7 +569,15 @@
         "name": "DeepSeek-V4-Pro (High, 20260813)",
         "value": 1445,
         "ci": 7,
-        "note": "9461 votos"
+        "note": "9453 votos"
+      },
+      {
+        "open": false,
+        "org": "xai",
+        "name": "Grok 4.20 Beta 1",
+        "value": 1445,
+        "ci": 5,
+        "note": "27457 votos"
       },
       {
         "open": true,
@@ -585,7 +585,7 @@
         "name": "Kimi K2.5 (Thinking)",
         "value": 1444,
         "ci": 3,
-        "note": "73391 votos"
+        "note": "73355 votos"
       },
       {
         "open": false,
@@ -593,7 +593,7 @@
         "name": "ERNIE 5.0 (0110)",
         "value": 1444,
         "ci": 4,
-        "note": "36000 votos"
+        "note": "35987 votos"
       },
       {
         "open": false,
@@ -601,7 +601,15 @@
         "name": "GPT-6 Astra (Max)",
         "value": 1443,
         "ci": 5,
-        "note": "26797 votos"
+        "note": "26911 votos"
+      },
+      {
+        "open": true,
+        "org": "alibaba",
+        "name": "Qwen3.8-27B",
+        "value": 1443,
+        "ci": 25,
+        "note": "559 votos"
       },
       {
         "open": true,
@@ -609,7 +617,7 @@
         "name": "Gemma 4 31B",
         "value": 1443,
         "ci": 7,
-        "note": "6098 votos"
+        "note": "6097 votos"
       },
       {
         "open": true,
@@ -617,7 +625,7 @@
         "name": "Inkling",
         "value": 1443,
         "ci": 4,
-        "note": "62218 votos"
+        "note": "62067 votos"
       },
       {
         "open": false,
@@ -625,7 +633,15 @@
         "name": "Step 5 Preview",
         "value": 1443,
         "ci": 6,
-        "note": "12174 votos"
+        "note": "12142 votos"
+      },
+      {
+        "open": false,
+        "org": "baidu",
+        "name": "ERNIE-5.0-Preview (1203)",
+        "value": 1443,
+        "ci": 6,
+        "note": "9717 votos"
       },
       {
         "open": false,
@@ -633,7 +649,7 @@
         "name": "GPT-5.1 (High)",
         "value": 1442,
         "ci": 4,
-        "note": "41286 votos"
+        "note": "41266 votos"
       },
       {
         "open": false,
@@ -641,15 +657,7 @@
         "name": "Gemini 3 Flash (Minimal)",
         "value": 1442,
         "ci": 3,
-        "note": "89564 votos"
-      },
-      {
-        "open": false,
-        "org": "baidu",
-        "name": "ERNIE-5.0-Preview (1203)",
-        "value": 1442,
-        "ci": 6,
-        "note": "9714 votos"
+        "note": "89535 votos"
       },
       {
         "open": false,
@@ -657,7 +665,15 @@
         "name": "Claude Sonnet 5 (High)",
         "value": 1442,
         "ci": 4,
-        "note": "52356 votos"
+        "note": "52277 votos"
+      },
+      {
+        "open": false,
+        "org": "minimax",
+        "name": "MiniMax-M4",
+        "value": 1442,
+        "ci": 9,
+        "note": "4987 votos"
       },
       {
         "open": true,
@@ -665,15 +681,7 @@
         "name": "Hy3",
         "value": 1441,
         "ci": 5,
-        "note": "18440 votos"
-      },
-      {
-        "open": true,
-        "org": "alibaba",
-        "name": "Qwen3.8-27B",
-        "value": 1441,
-        "ci": 25,
-        "note": "563 votos"
+        "note": "18735 votos"
       },
       {
         "open": true,
@@ -681,7 +689,7 @@
         "name": "GLM-4.6",
         "value": 1440,
         "ci": 4,
-        "note": "35553 votos"
+        "note": "35544 votos"
       },
       {
         "open": false,
@@ -689,7 +697,7 @@
         "name": "Qwen3-Max-Preview",
         "value": 1439,
         "ci": 5,
-        "note": "27203 votos"
+        "note": "27201 votos"
       },
       {
         "open": false,
@@ -697,7 +705,7 @@
         "name": "Claude Sonnet 4.5 (20250929)",
         "value": 1438,
         "ci": 3,
-        "note": "81740 votos"
+        "note": "81713 votos"
       },
       {
         "open": false,
@@ -705,7 +713,7 @@
         "name": "GPT-5.2 Chat (20260210)",
         "value": 1438,
         "ci": 4,
-        "note": "35460 votos"
+        "note": "35436 votos"
       },
       {
         "open": true,
@@ -713,7 +721,7 @@
         "name": "Qwen3.8-27B",
         "value": 1438,
         "ci": 4,
-        "note": "41029 votos"
+        "note": "40963 votos"
       },
       {
         "open": true,
@@ -721,7 +729,7 @@
         "name": "Qwen3.5-397B-A17B",
         "value": 1437,
         "ci": 3,
-        "note": "96771 votos"
+        "note": "96707 votos"
       },
       {
         "open": false,
@@ -729,15 +737,7 @@
         "name": "Grok 4.1 (Thinking)",
         "value": 1437,
         "ci": 3,
-        "note": "65759 votos"
-      },
-      {
-        "open": false,
-        "org": "xiaomi",
-        "name": "MiMo-V2-Pro",
-        "value": 1436,
-        "ci": 5,
-        "note": "25050 votos"
+        "note": "65726 votos"
       },
       {
         "open": false,
@@ -745,7 +745,7 @@
         "name": "Grok 4.1",
         "value": 1436,
         "ci": 3,
-        "note": "67899 votos"
+        "note": "67875 votos"
       },
       {
         "open": false,
@@ -753,7 +753,15 @@
         "name": "Qwen3.6-Plus",
         "value": 1436,
         "ci": 4,
-        "note": "47266 votos"
+        "note": "47250 votos"
+      },
+      {
+        "open": false,
+        "org": "xiaomi",
+        "name": "MiMo-V2-Pro",
+        "value": 1436,
+        "ci": 5,
+        "note": "25028 votos"
       },
       {
         "open": true,
@@ -761,7 +769,7 @@
         "name": "GLM-4.7",
         "value": 1436,
         "ci": 6,
-        "note": "12132 votos"
+        "note": "12127 votos"
       },
       {
         "open": false,
@@ -769,7 +777,7 @@
         "name": "Gemini 3.5 Flash-Lite",
         "value": 1435,
         "ci": 5,
-        "note": "34722 votos"
+        "note": "34692 votos"
       },
       {
         "open": true,
@@ -785,7 +793,7 @@
         "name": "Claude Sonnet 4.5 (High, 32K, 20250929)",
         "value": 1434,
         "ci": 3,
-        "note": "83007 votos"
+        "note": "82976 votos"
       },
       {
         "open": true,
@@ -801,7 +809,7 @@
         "name": "GPT-5.6 Luna (xHigh)",
         "value": 1431,
         "ci": 4,
-        "note": "40122 votos"
+        "note": "40098 votos"
       },
       {
         "open": true,
@@ -809,7 +817,7 @@
         "name": "GLM-4.5",
         "value": 1430,
         "ci": 5,
-        "note": "23708 votos"
+        "note": "23709 votos"
       },
       {
         "open": false,
@@ -817,7 +825,7 @@
         "name": "Grok 4.6 (High)",
         "value": 1430,
         "ci": 5,
-        "note": "34194 votos"
+        "note": "34134 votos"
       },
       {
         "open": false,
@@ -825,7 +833,7 @@
         "name": "ERNIE-5.0-Preview (1022)",
         "value": 1429,
         "ci": 9,
-        "note": "4721 votos"
+        "note": "4717 votos"
       },
       {
         "open": true,
@@ -833,7 +841,7 @@
         "name": "Mistral Large 3",
         "value": 1429,
         "ci": 3,
-        "note": "87917 votos"
+        "note": "87893 votos"
       },
       {
         "open": false,
@@ -841,7 +849,7 @@
         "name": "ChatGPT-4o Latest (20250326)",
         "value": 1428,
         "ci": 3,
-        "note": "81486 votos"
+        "note": "81465 votos"
       },
       {
         "open": true,
@@ -849,7 +857,7 @@
         "name": "MiMo-V2.5",
         "value": 1428,
         "ci": 4,
-        "note": "46420 votos"
+        "note": "46401 votos"
       },
       {
         "open": true,
@@ -857,7 +865,7 @@
         "name": "DeepSeek-R1 (0528)",
         "value": 1428,
         "ci": 6,
-        "note": "18149 votos"
+        "note": "18145 votos"
       },
       {
         "open": false,
@@ -865,15 +873,7 @@
         "name": "LongCat-Flash-Chat Exp (2602)",
         "value": 1426,
         "ci": 5,
-        "note": "28800 votos"
-      },
-      {
-        "open": false,
-        "org": "openai",
-        "name": "GPT-6.1 Terra (Max)",
-        "value": 1426,
-        "ci": 6,
-        "note": "16275 votos"
+        "note": "28793 votos"
       },
       {
         "open": false,
@@ -881,7 +881,7 @@
         "name": "Grok 3 Preview (02-24)",
         "value": 1426,
         "ci": 4,
-        "note": "32469 votos"
+        "note": "32474 votos"
       },
       {
         "open": true,
@@ -892,12 +892,12 @@
         "note": "8941 votos"
       },
       {
-        "open": true,
-        "org": "deepseek",
-        "name": "DeepSeek-V4-Flash Preview (High)",
+        "open": false,
+        "org": "openai",
+        "name": "GPT-6.1 Terra (Max)",
         "value": 1425,
-        "ci": 4,
-        "note": "50809 votos"
+        "ci": 6,
+        "note": "16513 votos"
       },
       {
         "open": true,
@@ -905,7 +905,7 @@
         "name": "DeepSeek-V3.2",
         "value": 1425,
         "ci": 3,
-        "note": "47616 votos"
+        "note": "47593 votos"
       },
       {
         "open": false,
@@ -913,7 +913,15 @@
         "name": "Mistral Medium 3.1 (2508)",
         "value": 1425,
         "ci": 3,
-        "note": "94426 votos"
+        "note": "94423 votos"
+      },
+      {
+        "open": true,
+        "org": "deepseek",
+        "name": "DeepSeek-V4-Flash Preview (High)",
+        "value": 1425,
+        "ci": 4,
+        "note": "50794 votos"
       },
       {
         "open": true,
@@ -921,23 +929,31 @@
         "name": "MiniMax-M3",
         "value": 1424,
         "ci": 3,
-        "note": "86076 votos"
+        "note": "86968 votos"
+      },
+      {
+        "open": true,
+        "org": "reflection",
+        "name": "Beam 1.0 501B A23B",
+        "value": 1423,
+        "ci": 10,
+        "note": "3960 votos"
       },
       {
         "open": false,
         "org": "xiaomi",
         "name": "MiMo-V2-Omni",
-        "value": 1423,
+        "value": 1422,
         "ci": 6,
-        "note": "20276 votos"
+        "note": "20270 votos"
       },
       {
         "open": true,
         "org": "meituan",
         "name": "LongCat-Flash-Chat",
-        "value": 1423,
+        "value": 1422,
         "ci": 6,
-        "note": "11101 votos"
+        "note": "11100 votos"
       },
       {
         "open": false,
@@ -945,7 +961,7 @@
         "name": "GPT-5.1",
         "value": 1422,
         "ci": 4,
-        "note": "44055 votos"
+        "note": "44046 votos"
       },
       {
         "open": true,
@@ -953,23 +969,15 @@
         "name": "DeepSeek-V3.2-Exp",
         "value": 1422,
         "ci": 6,
-        "note": "11897 votos"
-      },
-      {
-        "open": true,
-        "org": "reflection",
-        "name": "Beam 1.0 501B A23B",
-        "value": 1422,
-        "ci": 10,
-        "note": "3949 votos"
+        "note": "11896 votos"
       },
       {
         "open": true,
         "org": "mistral",
         "name": "Mistral Medium 3.5",
-        "value": 1421,
+        "value": 1420,
         "ci": 6,
-        "note": "11570 votos"
+        "note": "11568 votos"
       },
       {
         "open": true,
@@ -977,23 +985,7 @@
         "name": "Kimi K2.5 (Instant)",
         "value": 1420,
         "ci": 6,
-        "note": "8299 votos"
-      },
-      {
-        "open": true,
-        "org": "alibaba",
-        "name": "Qwen3-VL-235B-A22B-Instruct",
-        "value": 1420,
-        "ci": 7,
-        "note": "11262 votos"
-      },
-      {
-        "open": true,
-        "org": "deepseek",
-        "name": "DeepSeek-V3.1",
-        "value": 1420,
-        "ci": 6,
-        "note": "14550 votos"
+        "note": "8296 votos"
       },
       {
         "open": true,
@@ -1001,15 +993,31 @@
         "name": "DeepSeek-V3.2 (Thinking)",
         "value": 1420,
         "ci": 4,
-        "note": "41650 votos"
+        "note": "41637 votos"
+      },
+      {
+        "open": true,
+        "org": "alibaba",
+        "name": "Qwen3-VL-235B-A22B-Instruct",
+        "value": 1420,
+        "ci": 7,
+        "note": "11264 votos"
+      },
+      {
+        "open": true,
+        "org": "deepseek",
+        "name": "DeepSeek-V3.1",
+        "value": 1420,
+        "ci": 6,
+        "note": "14551 votos"
       },
       {
         "open": false,
         "org": "openai",
         "name": "GPT-5.5 Instant",
-        "value": 1419,
+        "value": 1420,
         "ci": 5,
-        "note": "26684 votos"
+        "note": "26679 votos"
       },
       {
         "open": false,
@@ -1017,7 +1025,7 @@
         "name": "amazon-nova-experimental-chat (12-10)",
         "value": 1419,
         "ci": 9,
-        "note": "3705 votos"
+        "note": "3704 votos"
       },
       {
         "open": false,
@@ -1025,7 +1033,7 @@
         "name": "Claude Opus 4.1 (Thinking 16K, 20250805)",
         "value": 1419,
         "ci": 3,
-        "note": "49252 votos"
+        "note": "49256 votos"
       },
       {
         "open": true,
@@ -1033,7 +1041,7 @@
         "name": "Qwen3-235B-A22B-Instruct (2507)",
         "value": 1419,
         "ci": 3,
-        "note": "97305 votos"
+        "note": "97289 votos"
       },
       {
         "open": true,
@@ -1041,7 +1049,7 @@
         "name": "DeepSeek-V3.1-Terminus (Thinking)",
         "value": 1419,
         "ci": 10,
-        "note": "3346 votos"
+        "note": "3351 votos"
       },
       {
         "open": false,
@@ -1049,7 +1057,7 @@
         "name": "Claude Opus 4.1 (20250805)",
         "value": 1418,
         "ci": 3,
-        "note": "76729 votos"
+        "note": "76716 votos"
       },
       {
         "open": true,
@@ -1057,7 +1065,7 @@
         "name": "Qwen3.5-122B-A10B",
         "value": 1418,
         "ci": 4,
-        "note": "29301 votos"
+        "note": "29291 votos"
       },
       {
         "open": false,
@@ -1073,15 +1081,7 @@
         "name": "Qwen3-Next-80B-A3B-Instruct",
         "value": 1417,
         "ci": 5,
-        "note": "22617 votos"
-      },
-      {
-        "open": true,
-        "org": "deepseek",
-        "name": "DeepSeek-V3.1-Terminus",
-        "value": 1417,
-        "ci": 10,
-        "note": "3595 votos"
+        "note": "22603 votos"
       },
       {
         "open": true,
@@ -1089,7 +1089,7 @@
         "name": "DeepSeek-V3.1 (Thinking)",
         "value": 1417,
         "ci": 7,
-        "note": "11411 votos"
+        "note": "11412 votos"
       },
       {
         "open": false,
@@ -1097,7 +1097,15 @@
         "name": "Gemini 2.5 Flash",
         "value": 1417,
         "ci": 2,
-        "note": "124577 votos"
+        "note": "124560 votos"
+      },
+      {
+        "open": true,
+        "org": "deepseek",
+        "name": "DeepSeek-V3.1-Terminus",
+        "value": 1417,
+        "ci": 10,
+        "note": "3598 votos"
       },
       {
         "open": false,
@@ -1105,7 +1113,7 @@
         "name": "GPT-5.2 (High)",
         "value": 1416,
         "ci": 4,
-        "note": "49059 votos"
+        "note": "49054 votos"
       },
       {
         "open": false,
@@ -1113,15 +1121,15 @@
         "name": "Gemini 3.1 Flash-Lite Preview",
         "value": 1416,
         "ci": 4,
-        "note": "63173 votos"
+        "note": "63155 votos"
       },
       {
         "open": true,
         "org": "alibaba",
         "name": "Qwen3-235B-A22B-Thinking (2507)",
-        "value": 1415,
+        "value": 1416,
         "ci": 7,
-        "note": "8797 votos"
+        "note": "8800 votos"
       },
       {
         "open": true,
@@ -1129,7 +1137,7 @@
         "name": "Mistral Large 4",
         "value": 1415,
         "ci": 6,
-        "note": "19459 votos"
+        "note": "20496 votos"
       },
       {
         "open": false,
@@ -1137,7 +1145,7 @@
         "name": "amazon-nova-experimental-chat (11-10)",
         "value": 1415,
         "ci": 4,
-        "note": "25792 votos"
+        "note": "25788 votos"
       },
       {
         "open": true,
@@ -1145,15 +1153,7 @@
         "name": "Kimi K2 Thinking Turbo",
         "value": 1414,
         "ci": 3,
-        "note": "62678 votos"
-      },
-      {
-        "open": false,
-        "org": "openai",
-        "name": "GPT-6.2 Sol (Max)",
-        "value": 1414,
-        "ci": 6,
-        "note": "24000 votos"
+        "note": "62669 votos"
       },
       {
         "open": true,
@@ -1161,7 +1161,15 @@
         "name": "Inkling-Small",
         "value": 1414,
         "ci": 5,
-        "note": "37166 votos"
+        "note": "37096 votos"
+      },
+      {
+        "open": false,
+        "org": "openai",
+        "name": "GPT-6.2 Sol (Max)",
+        "value": 1413,
+        "ci": 6,
+        "note": "24221 votos"
       },
       {
         "open": false,
@@ -1169,7 +1177,7 @@
         "name": "Qwen3-Max (2025-09-23)",
         "value": 1413,
         "ci": 6,
-        "note": "8986 votos"
+        "note": "8985 votos"
       },
       {
         "open": false,
@@ -1177,7 +1185,7 @@
         "name": "GPT-5.2",
         "value": 1412,
         "ci": 3,
-        "note": "82417 votos"
+        "note": "82385 votos"
       },
       {
         "open": false,
@@ -1185,7 +1193,7 @@
         "name": "GPT-5.4 mini (High)",
         "value": 1412,
         "ci": 4,
-        "note": "62285 votos"
+        "note": "62271 votos"
       },
       {
         "open": false,
@@ -1193,7 +1201,7 @@
         "name": "Grok 4 (0709)",
         "value": 1411,
         "ci": 4,
-        "note": "39511 votos"
+        "note": "39495 votos"
       },
       {
         "open": true,
@@ -1201,7 +1209,7 @@
         "name": "MiMo-V2-Flash (Non-Thinking)",
         "value": 1411,
         "ci": 3,
-        "note": "47548 votos"
+        "note": "47529 votos"
       },
       {
         "open": false,
@@ -1209,7 +1217,7 @@
         "name": "o3 (2025-04-16)",
         "value": 1410,
         "ci": 4,
-        "note": "58740 votos"
+        "note": "58727 votos"
       },
       {
         "open": true,
@@ -1217,7 +1225,7 @@
         "name": "Qwen3.5-27B",
         "value": 1409,
         "ci": 4,
-        "note": "28289 votos"
+        "note": "28283 votos"
       },
       {
         "open": false,
@@ -1225,7 +1233,7 @@
         "name": "Grok 4.1 Fast (Reasoning)",
         "value": 1408,
         "ci": 3,
-        "note": "56886 votos"
+        "note": "56873 votos"
       },
       {
         "open": true,
@@ -1233,7 +1241,7 @@
         "name": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
         "value": 1408,
         "ci": 10,
-        "note": "3990 votos"
+        "note": "3993 votos"
       },
       {
         "open": false,
@@ -1241,23 +1249,7 @@
         "name": "Grok 4 Fast (Non-Reasoning)",
         "value": 1407,
         "ci": 8,
-        "note": "6315 votos"
-      },
-      {
-        "open": false,
-        "org": "openai",
-        "name": "GPT-5 (High)",
-        "value": 1407,
-        "ci": 4,
-        "note": "31574 votos"
-      },
-      {
-        "open": false,
-        "org": "google",
-        "name": "Gemini 2.5 Flash Preview (09-2025)",
-        "value": 1406,
-        "ci": 4,
-        "note": "32731 votos"
+        "note": "6313 votos"
       },
       {
         "open": false,
@@ -1265,15 +1257,31 @@
         "name": "Hunyuan Vision 1.5 Thinking",
         "value": 1406,
         "ci": 12,
-        "note": "2152 votos"
+        "note": "2151 votos"
+      },
+      {
+        "open": false,
+        "org": "openai",
+        "name": "GPT-5 (High)",
+        "value": 1406,
+        "ci": 4,
+        "note": "31571 votos"
+      },
+      {
+        "open": false,
+        "org": "google",
+        "name": "Gemini 2.5 Flash Preview (09-2025)",
+        "value": 1406,
+        "ci": 4,
+        "note": "32724 votos"
       },
       {
         "open": true,
         "org": "minimax",
         "name": "MiniMax-M2.7",
-        "value": 1405,
+        "value": 1404,
         "ci": 3,
-        "note": "88679 votos"
+        "note": "88611 votos"
       },
       {
         "open": false,
@@ -1281,15 +1289,7 @@
         "name": "GPT-6.2 Astra (Max)",
         "value": 1404,
         "ci": 6,
-        "note": "22005 votos"
-      },
-      {
-        "open": true,
-        "org": "mistral",
-        "name": "Mistral 5 Flash (max)",
-        "value": 1403,
-        "ci": 12,
-        "note": "3501 votos"
+        "note": "22225 votos"
       },
       {
         "open": false,
@@ -1297,7 +1297,7 @@
         "name": "GPT-5 Chat",
         "value": 1403,
         "ci": 4,
-        "note": "31025 votos"
+        "note": "31023 votos"
       },
       {
         "open": true,
@@ -1305,15 +1305,15 @@
         "name": "Step-3.5-Flash",
         "value": 1402,
         "ci": 4,
-        "note": "59380 votos"
+        "note": "59354 votos"
       },
       {
         "open": true,
-        "org": "thinky",
-        "name": "Inkling 2 Small",
-        "value": 1402,
-        "ci": 12,
-        "note": "2642 votos"
+        "org": "mistral",
+        "name": "Mistral 5 Flash (max)",
+        "value": 1401,
+        "ci": 10,
+        "note": "4574 votos"
       },
       {
         "open": true,
@@ -1321,7 +1321,7 @@
         "name": "Hy3 preview",
         "value": 1401,
         "ci": 7,
-        "note": "6762 votos"
+        "note": "6761 votos"
       },
       {
         "open": false,
@@ -1329,23 +1329,23 @@
         "name": "Hunyuan T1 (20250711)",
         "value": 1401,
         "ci": 9,
-        "note": "4576 votos"
+        "note": "4575 votos"
+      },
+      {
+        "open": true,
+        "org": "thinky",
+        "name": "Inkling 2 Small",
+        "value": 1401,
+        "ci": 12,
+        "note": "2631 votos"
       },
       {
         "open": true,
         "org": "alibaba",
         "name": "Qwen3-VL-235B-A22B-Thinking",
-        "value": 1401,
-        "ci": 7,
-        "note": "7811 votos"
-      },
-      {
-        "open": false,
-        "org": "openai",
-        "name": "GPT-6 Sol (Max)",
         "value": 1400,
-        "ci": 5,
-        "note": "29489 votos"
+        "ci": 7,
+        "note": "7814 votos"
       },
       {
         "open": false,
@@ -1353,7 +1353,15 @@
         "name": "Claude Haiku 5.5 (High)",
         "value": 1400,
         "ci": 5,
-        "note": "27342 votos"
+        "note": "28340 votos"
+      },
+      {
+        "open": false,
+        "org": "openai",
+        "name": "GPT-6 Sol (Max)",
+        "value": 1399,
+        "ci": 5,
+        "note": "29574 votos"
       },
       {
         "open": false,
@@ -1361,23 +1369,23 @@
         "name": "Grok 4 Fast (Reasoning)",
         "value": 1399,
         "ci": 5,
-        "note": "18136 votos"
+        "note": "18137 votos"
       },
       {
         "open": false,
         "org": "xai",
         "name": "Grok 4.7 (xHigh)",
-        "value": 1398,
+        "value": 1399,
         "ci": 5,
-        "note": "34820 votos"
+        "note": "35765 votos"
       },
       {
         "open": false,
         "org": "alibaba",
         "name": "Qwen3.5-Flash",
-        "value": 1398,
+        "value": 1397,
         "ci": 4,
-        "note": "60772 votos"
+        "note": "60740 votos"
       },
       {
         "open": false,
@@ -1385,7 +1393,7 @@
         "name": "Grok 4.3",
         "value": 1397,
         "ci": 4,
-        "note": "69597 votos"
+        "note": "69554 votos"
       },
       {
         "open": false,
@@ -1393,7 +1401,7 @@
         "name": "Claude Haiku 4.5 (20251001)",
         "value": 1397,
         "ci": 2,
-        "note": "152905 votos"
+        "note": "152824 votos"
       },
       {
         "open": true,
@@ -1401,7 +1409,7 @@
         "name": "Qwen3.5-35B-A3B",
         "value": 1395,
         "ci": 4,
-        "note": "30007 votos"
+        "note": "30002 votos"
       },
       {
         "open": true,
@@ -1409,7 +1417,7 @@
         "name": "MiMo-V2-Flash (Thinking)",
         "value": 1395,
         "ci": 6,
-        "note": "11042 votos"
+        "note": "11034 votos"
       },
       {
         "open": false,
@@ -1417,7 +1425,7 @@
         "name": "amazon-nova-experimental-chat (26-01-10)",
         "value": 1394,
         "ci": 10,
-        "note": "3511 votos"
+        "note": "3509 votos"
       },
       {
         "open": false,
@@ -1425,15 +1433,15 @@
         "name": "amazon-nova-experimental-chat (10-20)",
         "value": 1394,
         "ci": 6,
-        "note": "11539 votos"
+        "note": "11532 votos"
       },
       {
         "open": true,
         "org": "alibaba",
         "name": "Qwen3-235B-A22B (Non-Thinking)",
-        "value": 1394,
+        "value": 1393,
         "ci": 5,
-        "note": "37389 votos"
+        "note": "37380 votos"
       },
       {
         "open": true,
@@ -1441,7 +1449,7 @@
         "name": "MiniMax-M2.1 Preview",
         "value": 1392,
         "ci": 5,
-        "note": "17080 votos"
+        "note": "17075 votos"
       },
       {
         "open": true,
@@ -1449,7 +1457,7 @@
         "name": "Muse Glimmer",
         "value": 1390,
         "ci": 10,
-        "note": "3758 votos"
+        "note": "3763 votos"
       },
       {
         "open": false,
@@ -1457,15 +1465,15 @@
         "name": "GPT-5.3 Chat",
         "value": 1389,
         "ci": 4,
-        "note": "33878 votos"
+        "note": "33855 votos"
       },
       {
         "open": false,
         "org": "openai",
         "name": "GPT-6 Luna (Max)",
-        "value": 1389,
+        "value": 1388,
         "ci": 3,
-        "note": "159007 votos"
+        "note": "161140 votos"
       },
       {
         "open": false,
@@ -1473,15 +1481,7 @@
         "name": "Solar Pro 4",
         "value": 1388,
         "ci": 5,
-        "note": "26686 votos"
-      },
-      {
-        "open": true,
-        "org": "zai",
-        "name": "GLM-4.5-Air",
-        "value": 1384,
-        "ci": 4,
-        "note": "30535 votos"
+        "note": "26633 votos"
       },
       {
         "open": true,
@@ -1489,7 +1489,15 @@
         "name": "Qwen3-30B-A3B-Instruct (2507)",
         "value": 1384,
         "ci": 5,
-        "note": "23232 votos"
+        "note": "23229 votos"
+      },
+      {
+        "open": true,
+        "org": "zai",
+        "name": "GLM-4.5-Air",
+        "value": 1384,
+        "ci": 4,
+        "note": "30528 votos"
       },
       {
         "open": false,
@@ -1497,7 +1505,7 @@
         "name": "GPT-4.1 (2025-04-14)",
         "value": 1383,
         "ci": 4,
-        "note": "50152 votos"
+        "note": "50150 votos"
       },
       {
         "open": true,
@@ -1505,7 +1513,7 @@
         "name": "Kimi K2 Preview (0905)",
         "value": 1380,
         "ci": 7,
-        "note": "11551 votos"
+        "note": "11560 votos"
       },
       {
         "open": false,
@@ -1513,7 +1521,7 @@
         "name": "Gemini 2.5 Flash-Lite Preview (Non-Thinking, 09-2025)",
         "value": 1379,
         "ci": 3,
-        "note": "47065 votos"
+        "note": "47055 votos"
       },
       {
         "open": true,
@@ -1521,7 +1529,7 @@
         "name": "NVIDIA-Nemotron-3-Super-120B-A12B",
         "value": 1377,
         "ci": 7,
-        "note": "7833 votos"
+        "note": "7831 votos"
       },
       {
         "open": false,
@@ -1529,7 +1537,7 @@
         "name": "Hunyuan TurboS (20250416)",
         "value": 1377,
         "ci": 6,
-        "note": "10620 votos"
+        "note": "10618 votos"
       },
       {
         "open": false,
@@ -1537,7 +1545,7 @@
         "name": "Claude Opus 4 (Thinking 16K, 20250514)",
         "value": 1377,
         "ci": 4,
-        "note": "35790 votos"
+        "note": "35785 votos"
       },
       {
         "open": true,
@@ -1545,15 +1553,15 @@
         "name": "GLM-4.6V",
         "value": 1376,
         "ci": 11,
-        "note": "2817 votos"
+        "note": "2815 votos"
       },
       {
         "open": true,
         "org": "deepseek",
         "name": "DeepSeek-V3 (0324)",
-        "value": 1375,
+        "value": 1374,
         "ci": 4,
-        "note": "44884 votos"
+        "note": "44875 votos"
       },
       {
         "open": false,
@@ -1561,7 +1569,7 @@
         "name": "GPT-5 mini (High)",
         "value": 1374,
         "ci": 5,
-        "note": "26656 votos"
+        "note": "26659 votos"
       },
       {
         "open": true,
@@ -1577,7 +1585,7 @@
         "name": "GPT-5.4 nano (High)",
         "value": 1372,
         "ci": 4,
-        "note": "61223 votos"
+        "note": "61189 votos"
       },
       {
         "open": true,
@@ -1585,7 +1593,7 @@
         "name": "Kimi K2 Preview (0711)",
         "value": 1371,
         "ci": 5,
-        "note": "27069 votos"
+        "note": "27062 votos"
       },
       {
         "open": false,
@@ -1593,15 +1601,15 @@
         "name": "Mistral Medium 3 (2505)",
         "value": 1370,
         "ci": 5,
-        "note": "32732 votos"
+        "note": "32724 votos"
       },
       {
         "open": false,
         "org": "xai",
         "name": "Grok 3 Mini (High)",
-        "value": 1370,
+        "value": 1369,
         "ci": 5,
-        "note": "15557 votos"
+        "note": "15556 votos"
       },
       {
         "open": false,
@@ -1609,7 +1617,7 @@
         "name": "Gemini 2.5 Flash-Lite Preview (Thinking, 06-17)",
         "value": 1369,
         "ci": 4,
-        "note": "32293 votos"
+        "note": "32289 votos"
       },
       {
         "open": true,
@@ -1617,7 +1625,7 @@
         "name": "Qwen3-Next-80B-A3B-Thinking",
         "value": 1369,
         "ci": 6,
-        "note": "13415 votos"
+        "note": "13414 votos"
       },
       {
         "open": false,
@@ -1625,7 +1633,7 @@
         "name": "Qwen2.5-Max",
         "value": 1367,
         "ci": 4,
-        "note": "32475 votos"
+        "note": "32476 votos"
       },
       {
         "open": true,
@@ -1633,7 +1641,7 @@
         "name": "Qwen3-235B-A22B",
         "value": 1366,
         "ci": 5,
-        "note": "25905 votos"
+        "note": "25899 votos"
       },
       {
         "open": false,
@@ -1641,7 +1649,7 @@
         "name": "Claude Opus 4 (20250514)",
         "value": 1366,
         "ci": 4,
-        "note": "42926 votos"
+        "note": "42928 votos"
       },
       {
         "open": false,
@@ -1657,15 +1665,15 @@
         "name": "gpt-oss-120b",
         "value": 1366,
         "ci": 4,
-        "note": "30042 votos"
+        "note": "30031 votos"
       },
       {
         "open": false,
         "org": "xai",
         "name": "Grok 3 Mini Beta",
-        "value": 1364,
+        "value": 1365,
         "ci": 5,
-        "note": "20884 votos"
+        "note": "20886 votos"
       },
       {
         "open": false,
@@ -1673,15 +1681,7 @@
         "name": "amazon-nova-experimental-chat (10-09)",
         "value": 1364,
         "ci": 11,
-        "note": "2773 votos"
-      },
-      {
-        "open": true,
-        "org": "mistral",
-        "name": "Mistral 5 Nano (max)",
-        "value": 1364,
-        "ci": 12,
-        "note": "3479 votos"
+        "note": "2772 votos"
       },
       {
         "open": false,
@@ -1689,7 +1689,7 @@
         "name": "Amazon Nova 2 Lite",
         "value": 1362,
         "ci": 6,
-        "note": "12308 votos"
+        "note": "12309 votos"
       },
       {
         "open": true,
@@ -1697,15 +1697,23 @@
         "name": "Ling-flash-2.0",
         "value": 1361,
         "ci": 7,
-        "note": "6918 votos"
+        "note": "6916 votos"
       },
       {
         "open": true,
         "org": "ibm",
         "name": "Granite 4.2 30B",
-        "value": 1361,
+        "value": 1360,
         "ci": 11,
-        "note": "3286 votos"
+        "note": "3276 votos"
+      },
+      {
+        "open": true,
+        "org": "mistral",
+        "name": "Mistral 5 Nano (max)",
+        "value": 1360,
+        "ci": 11,
+        "note": "4542 votos"
       },
       {
         "open": true,
@@ -1713,7 +1721,7 @@
         "name": "MiniMax-M2.5",
         "value": 1359,
         "ci": 4,
-        "note": "42207 votos"
+        "note": "42190 votos"
       },
       {
         "open": true,
@@ -1721,7 +1729,7 @@
         "name": "Gemma 3 27B IT",
         "value": 1358,
         "ci": 4,
-        "note": "46562 votos"
+        "note": "46556 votos"
       },
       {
         "open": true,
@@ -1729,7 +1737,7 @@
         "name": "Qwen3-Coder-480B-A35B-Instruct",
         "value": 1356,
         "ci": 5,
-        "note": "25110 votos"
+        "note": "25111 votos"
       },
       {
         "open": true,
@@ -1737,7 +1745,7 @@
         "name": "INTELLECT-3",
         "value": 1356,
         "ci": 8,
-        "note": "5398 votos"
+        "note": "5400 votos"
       },
       {
         "open": false,
@@ -1745,7 +1753,7 @@
         "name": "Mercury 2",
         "value": 1354,
         "ci": 10,
-        "note": "3143 votos"
+        "note": "3146 votos"
       },
       {
         "open": false,
@@ -1753,7 +1761,7 @@
         "name": "Gemini 2.0 Flash (001)",
         "value": 1354,
         "ci": 4,
-        "note": "43408 votos"
+        "note": "43413 votos"
       },
       {
         "open": false,
@@ -1777,7 +1785,7 @@
         "name": "Claude Sonnet 4 (Thinking 32K, 20250514)",
         "value": 1351,
         "ci": 5,
-        "note": "34057 votos"
+        "note": "34031 votos"
       },
       {
         "open": true,
@@ -1785,7 +1793,7 @@
         "name": "GLM-4.7-Flash",
         "value": 1351,
         "ci": 6,
-        "note": "11903 votos"
+        "note": "11899 votos"
       },
       {
         "open": true,
@@ -1793,7 +1801,7 @@
         "name": "Step-3",
         "value": 1350,
         "ci": 7,
-        "note": "6265 votos"
+        "note": "6267 votos"
       },
       {
         "open": true,
@@ -1801,7 +1809,7 @@
         "name": "NVIDIA-Nemotron-3-Nano-30B-A3B (BF16)",
         "value": 1348,
         "ci": 5,
-        "note": "15630 votos"
+        "note": "15625 votos"
       },
       {
         "open": true,
@@ -1809,7 +1817,7 @@
         "name": "Inkling 2 Mini",
         "value": 1347,
         "ci": 7,
-        "note": "10960 votos"
+        "note": "11967 votos"
       },
       {
         "open": true,
@@ -1817,7 +1825,7 @@
         "name": "MiniMax-M1",
         "value": 1343,
         "ci": 4,
-        "note": "34205 votos"
+        "note": "34195 votos"
       },
       {
         "open": false,
@@ -1825,15 +1833,7 @@
         "name": "GPT-4.1 mini (2025-04-14)",
         "value": 1341,
         "ci": 4,
-        "note": "38617 votos"
-      },
-      {
-        "open": true,
-        "org": "arcee-ai",
-        "name": "Trinity Large Thinking",
-        "value": 1340,
-        "ci": 5,
-        "note": "29779 votos"
+        "note": "38612 votos"
       },
       {
         "open": true,
@@ -1849,7 +1849,15 @@
         "name": "MiniMax-M2",
         "value": 1340,
         "ci": 8,
-        "note": "6813 votos"
+        "note": "6810 votos"
+      },
+      {
+        "open": true,
+        "org": "arcee-ai",
+        "name": "Trinity Large Thinking",
+        "value": 1340,
+        "ci": 5,
+        "note": "29772 votos"
       },
       {
         "open": false,
@@ -1857,7 +1865,7 @@
         "name": "Claude Sonnet 4 (20250514)",
         "value": 1339,
         "ci": 4,
-        "note": "39070 votos"
+        "note": "39065 votos"
       },
       {
         "open": true,
@@ -1865,23 +1873,23 @@
         "name": "Trinity Large Preview",
         "value": 1339,
         "ci": 4,
-        "note": "30818 votos"
+        "note": "30820 votos"
       },
       {
         "open": true,
         "org": "nvidia",
         "name": "Llama 3.3 Nemotron Super 49B v1.5",
-        "value": 1338,
+        "value": 1339,
         "ci": 10,
-        "note": "3323 votos"
+        "note": "3321 votos"
       },
       {
         "open": true,
         "org": "mistral",
         "name": "Mistral Small 3.2 (2506)",
-        "value": 1338,
+        "value": 1339,
         "ci": 5,
-        "note": "17416 votos"
+        "note": "17420 votos"
       },
       {
         "open": false,
@@ -1897,7 +1905,7 @@
         "name": "Step-1o Turbo (202506)",
         "value": 1336,
         "ci": 7,
-        "note": "8898 votos"
+        "note": "8893 votos"
       },
       {
         "open": true,
@@ -1913,15 +1921,7 @@
         "name": "Ring-flash-2.0",
         "value": 1334,
         "ci": 7,
-        "note": "6960 votos"
-      },
-      {
-        "open": true,
-        "org": "zai",
-        "name": "GLM-4.5V",
-        "value": 1333,
-        "ci": 8,
-        "note": "4801 votos"
+        "note": "6958 votos"
       },
       {
         "open": true,
@@ -1933,11 +1933,19 @@
       },
       {
         "open": true,
+        "org": "zai",
+        "name": "GLM-4.5V",
+        "value": 1332,
+        "ci": 8,
+        "note": "4802 votos"
+      },
+      {
+        "open": true,
         "org": "cohere",
         "name": "Command A (03-2025)",
         "value": 1331,
         "ci": 3,
-        "note": "55593 votos"
+        "note": "55589 votos"
       },
       {
         "open": false,
@@ -1961,7 +1969,7 @@
         "name": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B (NVFP4)",
         "value": 1329,
         "ci": 5,
-        "note": "24848 votos"
+        "note": "24815 votos"
       },
       {
         "open": true,
@@ -1969,7 +1977,7 @@
         "name": "QwQ-32B",
         "value": 1329,
         "ci": 4,
-        "note": "25149 votos"
+        "note": "25148 votos"
       },
       {
         "open": false,
@@ -1993,15 +2001,7 @@
         "name": "GPT-5 nano (High)",
         "value": 1320,
         "ci": 7,
-        "note": "8110 votos"
-      },
-      {
-        "open": true,
-        "org": "ibm",
-        "name": "Granite 4.2 8B",
-        "value": 1320,
-        "ci": 11,
-        "note": "3161 votos"
+        "note": "8112 votos"
       },
       {
         "open": false,
@@ -2012,12 +2012,20 @@
         "note": "2220 votos"
       },
       {
+        "open": true,
+        "org": "ibm",
+        "name": "Granite 4.2 8B",
+        "value": 1320,
+        "ci": 11,
+        "note": "3156 votos"
+      },
+      {
         "open": false,
         "org": "openai",
         "name": "o3-mini",
         "value": 1320,
         "ci": 4,
-        "note": "56666 votos"
+        "note": "56662 votos"
       },
       {
         "open": true,
@@ -2049,7 +2057,7 @@
         "name": "Qwen3-30B-A3B",
         "value": 1317,
         "ci": 5,
-        "note": "26114 votos"
+        "note": "26112 votos"
       },
       {
         "open": false,
@@ -2057,15 +2065,7 @@
         "name": "Claude 3.7 Sonnet (Thinking 32K, 20250219)",
         "value": 1314,
         "ci": 4,
-        "note": "38109 votos"
-      },
-      {
-        "open": false,
-        "org": "tencent",
-        "name": "Hunyuan Turbo (0110)",
-        "value": 1311,
-        "ci": 11,
-        "note": "2290 votos"
+        "note": "38112 votos"
       },
       {
         "open": true,
@@ -2074,6 +2074,14 @@
         "value": 1311,
         "ci": 6,
         "note": "11714 votos"
+      },
+      {
+        "open": false,
+        "org": "tencent",
+        "name": "Hunyuan Turbo (0110)",
+        "value": 1311,
+        "ci": 11,
+        "note": "2290 votos"
       },
       {
         "open": true,
@@ -2089,7 +2097,7 @@
         "name": "Gemma 3n E4B IT",
         "value": 1306,
         "ci": 5,
-        "note": "22093 votos"
+        "note": "22094 votos"
       },
       {
         "open": false,
@@ -2121,7 +2129,7 @@
         "name": "Olmo 3 32B Think",
         "value": 1299,
         "ci": 8,
-        "note": "5786 votos"
+        "note": "5780 votos"
       },
       {
         "open": false,
@@ -2129,7 +2137,7 @@
         "name": "Claude 3.7 Sonnet (20250219)",
         "value": 1299,
         "ci": 4,
-        "note": "42526 votos"
+        "note": "42521 votos"
       },
       {
         "open": false,
@@ -2145,7 +2153,7 @@
         "name": "Claude 3.5 Sonnet (20241022)",
         "value": 1298,
         "ci": 3,
-        "note": "87734 votos"
+        "note": "87737 votos"
       },
       {
         "open": true,
@@ -2161,7 +2169,7 @@
         "name": "Granite 4.2 3B",
         "value": 1293,
         "ci": 12,
-        "note": "3152 votos"
+        "note": "3149 votos"
       },
       {
         "open": true,
@@ -2177,7 +2185,7 @@
         "name": "Granite 4.1 8B",
         "value": 1291,
         "ci": 10,
-        "note": "4099 votos"
+        "note": "4098 votos"
       },
       {
         "open": true,
@@ -2209,7 +2217,7 @@
         "name": "gpt-oss-20b",
         "value": 1288,
         "ci": 6,
-        "note": "10389 votos"
+        "note": "10384 votos"
       },
       {
         "open": true,
@@ -2217,7 +2225,15 @@
         "name": "Llama 4 Maverick 17B 128E Instruct",
         "value": 1287,
         "ci": 4,
-        "note": "39368 votos"
+        "note": "39371 votos"
+      },
+      {
+        "open": true,
+        "org": "allenai",
+        "name": "Molmo 2 8B",
+        "value": 1287,
+        "ci": 21,
+        "note": "817 votos"
       },
       {
         "open": false,
@@ -2226,14 +2242,6 @@
         "value": 1287,
         "ci": 4,
         "note": "34902 votos"
-      },
-      {
-        "open": true,
-        "org": "allenai",
-        "name": "Molmo 2 8B",
-        "value": 1286,
-        "ci": 21,
-        "note": "818 votos"
       },
       {
         "open": false,
@@ -2276,14 +2284,6 @@
         "note": "45499 votos"
       },
       {
-        "open": false,
-        "org": "inception-ai",
-        "name": "Mercury",
-        "value": 1282,
-        "ci": 14,
-        "note": "1955 votos"
-      },
-      {
         "open": true,
         "org": "alibaba",
         "name": "Qwen-Max (0919)",
@@ -2298,6 +2298,14 @@
         "value": 1282,
         "ci": 4,
         "note": "59656 votos"
+      },
+      {
+        "open": false,
+        "org": "inception-ai",
+        "name": "Mercury",
+        "value": 1281,
+        "ci": 14,
+        "note": "1952 votos"
       },
       {
         "open": false,
@@ -2321,7 +2329,7 @@
         "name": "Llama 4 Scout 17B 16E Instruct",
         "value": 1279,
         "ci": 5,
-        "note": "29735 votos"
+        "note": "29724 votos"
       },
       {
         "open": false,
@@ -2337,7 +2345,7 @@
         "name": "Mistral Small 3.1 24B Instruct (2503)",
         "value": 1277,
         "ci": 5,
-        "note": "32632 votos"
+        "note": "32628 votos"
       },
       {
         "open": true,
@@ -2345,7 +2353,7 @@
         "name": "Llama 3.3 70B Instruct",
         "value": 1274,
         "ci": 3,
-        "note": "54456 votos"
+        "note": "54452 votos"
       },
       {
         "open": false,
@@ -2359,7 +2367,7 @@
         "open": false,
         "org": "google",
         "name": "Gemini 1.5 Pro (001)",
-        "value": 1273,
+        "value": 1274,
         "ci": 4,
         "note": "79138 votos"
       },
@@ -2385,7 +2393,7 @@
         "name": "Olmo 3.1 32B Think",
         "value": 1271,
         "ci": 7,
-        "note": "8234 votos"
+        "note": "8231 votos"
       },
       {
         "open": true,
@@ -2433,7 +2441,7 @@
         "name": "Hunyuan Large Vision",
         "value": 1263,
         "ci": 9,
-        "note": "5275 votos"
+        "note": "5270 votos"
       },
       {
         "open": false,
@@ -2481,7 +2489,7 @@
         "name": "Claude 3.5 Haiku (20241022)",
         "value": 1255,
         "ci": 3,
-        "note": "68964 votos"
+        "note": "68966 votos"
       },
       {
         "open": false,
@@ -2489,7 +2497,7 @@
         "name": "Magistral Medium (2506)",
         "value": 1255,
         "ci": 6,
-        "note": "11471 votos"
+        "note": "11472 votos"
       },
       {
         "open": false,
@@ -2505,7 +2513,7 @@
         "name": "Granite-4.0-H-Small",
         "value": 1241,
         "ci": 8,
-        "note": "5605 votos"
+        "note": "5602 votos"
       },
       {
         "open": false,
@@ -2559,7 +2567,7 @@
         "open": false,
         "org": "amazon",
         "name": "Amazon Nova Lite 1.0",
-        "value": 1228,
+        "value": 1229,
         "ci": 5,
         "note": "19372 votos"
       },
@@ -2775,7 +2783,7 @@
         "open": false,
         "org": "mistral",
         "name": "Mistral Large (2402)",
-        "value": 1176,
+        "value": 1177,
         "ci": 5,
         "note": "62436 votos"
       },
@@ -2943,7 +2951,7 @@
         "open": true,
         "org": "zeroone-ai",
         "name": "Yi 34B Chat",
-        "value": 1128,
+        "value": 1129,
         "ci": 7,
         "note": "15483 votos"
       },
@@ -3111,7 +3119,7 @@
         "open": true,
         "org": "nousresearch",
         "name": "OpenHermes 2.5 Mistral 7B",
-        "value": 1092,
+        "value": 1093,
         "ci": 10,
         "note": "5006 votos"
       },
@@ -3207,7 +3215,7 @@
         "open": true,
         "org": "meta",
         "name": "Code Llama 34B Instruct",
-        "value": 1065,
+        "value": 1066,
         "ci": 9,
         "note": "7366 votos"
       },
@@ -3464,7 +3472,7 @@
         "org": "meta",
         "name": "LLaMA 13B",
         "value": 834,
-        "ci": 16,
+        "ci": 15,
         "note": "2391 votos"
       }
     ],
@@ -3473,9 +3481,17 @@
         "open": false,
         "org": "openai",
         "name": "GPT-6.3 Astra (Max)",
-        "value": 1939,
+        "value": 1938,
         "ci": 18,
-        "note": "2222 votos"
+        "note": "2226 votos"
+      },
+      {
+        "open": false,
+        "org": "anthropic",
+        "name": "Claude Opus 5.6 (High)",
+        "value": 1853,
+        "ci": 21,
+        "note": "1374 votos"
       },
       {
         "open": false,
@@ -3483,31 +3499,31 @@
         "name": "Claude Opus 5.5 (Max)",
         "value": 1820,
         "ci": 9,
-        "note": "6691 votos"
+        "note": "6724 votos"
       },
       {
         "open": false,
         "org": "anthropic",
         "name": "Claude Fable 5.2 (xHigh)",
-        "value": 1817,
+        "value": 1815,
         "ci": 12,
-        "note": "3651 votos"
-      },
-      {
-        "open": false,
-        "org": "openai",
-        "name": "GPT-6.2 Astra (Max)",
-        "value": 1780,
-        "ci": 10,
-        "note": "4526 votos"
+        "note": "3696 votos"
       },
       {
         "open": false,
         "org": "moonshot",
         "name": "Kimi K3.2 Flash (Max)",
-        "value": 1776,
+        "value": 1780,
         "ci": 19,
-        "note": "1323 votos"
+        "note": "1421 votos"
+      },
+      {
+        "open": false,
+        "org": "openai",
+        "name": "GPT-6.2 Astra (Max)",
+        "value": 1779,
+        "ci": 10,
+        "note": "4516 votos"
       },
       {
         "open": false,
@@ -3515,7 +3531,7 @@
         "name": "Claude Sonnet 5.5 (xHigh)",
         "value": 1771,
         "ci": 8,
-        "note": "8836 votos"
+        "note": "8872 votos"
       },
       {
         "open": false,
@@ -3523,23 +3539,23 @@
         "name": "GPT-6 Astra (Max)",
         "value": 1766,
         "ci": 7,
-        "note": "11390 votos"
+        "note": "11357 votos"
       },
       {
         "open": false,
         "org": "google",
         "name": "Gemini 4 Neon (xHigh)",
-        "value": 1761,
-        "ci": 10,
-        "note": "5098 votos"
+        "value": 1762,
+        "ci": 9,
+        "note": "5166 votos"
       },
       {
         "open": false,
         "org": "google",
         "name": "Gemini 4 Carbon (High)",
-        "value": 1759,
+        "value": 1758,
         "ci": 10,
-        "note": "5470 votos"
+        "note": "5538 votos"
       },
       {
         "open": false,
@@ -3547,7 +3563,7 @@
         "name": "Gemini Helium (xHigh)",
         "value": 1756,
         "ci": 14,
-        "note": "3109 votos"
+        "note": "3114 votos"
       },
       {
         "open": false,
@@ -3555,7 +3571,7 @@
         "name": "GPT-6.2 Sol (Max)",
         "value": 1756,
         "ci": 10,
-        "note": "4552 votos"
+        "note": "4559 votos"
       },
       {
         "open": false,
@@ -3563,31 +3579,31 @@
         "name": "GPT-6.1 Sol (Max)",
         "value": 1750,
         "ci": 8,
-        "note": "8443 votos"
-      },
-      {
-        "open": false,
-        "org": "microsoft-ai",
-        "name": "MAI-Code-2.1",
-        "value": 1745,
-        "ci": 20,
-        "note": "1017 votos"
+        "note": "8429 votos"
       },
       {
         "open": false,
         "org": "anthropic",
         "name": "Claude Fable 5.1 (Max)",
-        "value": 1744,
+        "value": 1742,
         "ci": 7,
-        "note": "12381 votos"
+        "note": "12397 votos"
+      },
+      {
+        "open": false,
+        "org": "microsoft-ai",
+        "name": "MAI-Code-2.1",
+        "value": 1742,
+        "ci": 20,
+        "note": "1089 votos"
       },
       {
         "open": false,
         "org": "alibaba",
         "name": "Qwen4-Max (xHigh)",
-        "value": 1737,
+        "value": 1736,
         "ci": 12,
-        "note": "3177 votos"
+        "note": "3251 votos"
       },
       {
         "open": false,
@@ -3595,15 +3611,15 @@
         "name": "MiniMax-M4",
         "value": 1732,
         "ci": 12,
-        "note": "3000 votos"
+        "note": "3070 votos"
       },
       {
         "open": false,
         "org": "meta",
         "name": "Muse Wonder Full (Max)",
         "value": 1722,
-        "ci": 14,
-        "note": "2024 votos"
+        "ci": 15,
+        "note": "2021 votos"
       },
       {
         "open": false,
@@ -3611,23 +3627,23 @@
         "name": "Claude Sonnet 5.5 (High)",
         "value": 1710,
         "ci": 7,
-        "note": "10943 votos"
+        "note": "10997 votos"
       },
       {
         "open": true,
         "org": "deepseek",
         "name": "DeepSeek-V4.1-Flash-20261214 (Max)",
-        "value": 1705,
-        "ci": 11,
-        "note": "4743 votos"
+        "value": 1701,
+        "ci": 10,
+        "note": "5538 votos"
       },
       {
         "open": false,
         "org": "google",
         "name": "Gemini 4 Hydrogen (xHigh)",
-        "value": 1698,
+        "value": 1697,
         "ci": 10,
-        "note": "4667 votos"
+        "note": "4712 votos"
       },
       {
         "open": false,
@@ -3635,15 +3651,7 @@
         "name": "GPT-6.1 Terra (Max)",
         "value": 1694,
         "ci": 8,
-        "note": "7557 votos"
-      },
-      {
-        "open": false,
-        "org": "zai",
-        "name": "GLM-5.4 (Max)",
-        "value": 1692,
-        "ci": 10,
-        "note": "3804 votos"
+        "note": "7547 votos"
       },
       {
         "open": false,
@@ -3651,7 +3659,15 @@
         "name": "Claude Opus 5 (Max)",
         "value": 1692,
         "ci": 6,
-        "note": "19340 votos"
+        "note": "19297 votos"
+      },
+      {
+        "open": true,
+        "org": "zai",
+        "name": "GLM-5.4 (Max)",
+        "value": 1692,
+        "ci": 10,
+        "note": "3872 votos"
       },
       {
         "open": false,
@@ -3659,31 +3675,31 @@
         "name": "Gemini 4 Argon (High)",
         "value": 1684,
         "ci": 8,
-        "note": "7984 votos"
+        "note": "7960 votos"
       },
       {
         "open": true,
         "org": "moonshot",
         "name": "Kimi K3.1 Pro (Max)",
-        "value": 1681,
+        "value": 1682,
         "ci": 8,
-        "note": "8094 votos"
+        "note": "8149 votos"
       },
       {
         "open": false,
         "org": "openai",
         "name": "GPT-6 Sol (Max)",
-        "value": 1673,
+        "value": 1674,
         "ci": 7,
-        "note": "10424 votos"
+        "note": "10368 votos"
       },
       {
         "open": false,
         "org": "bytedance",
         "name": "Seed-2.2-turbo",
-        "value": 1672,
+        "value": 1671,
         "ci": 14,
-        "note": "1848 votos"
+        "note": "1905 votos"
       },
       {
         "open": false,
@@ -3691,15 +3707,15 @@
         "name": "Qwen3.8-Max",
         "value": 1671,
         "ci": 12,
-        "note": "3333 votos"
+        "note": "3334 votos"
       },
       {
         "open": false,
         "org": "alibaba",
         "name": "Qwen3.8-Max (0902)",
-        "value": 1668,
+        "value": 1667,
         "ci": 5,
-        "note": "34938 votos"
+        "note": "35485 votos"
       },
       {
         "open": true,
@@ -3707,15 +3723,7 @@
         "name": "Kimi K3 (Max)",
         "value": 1659,
         "ci": 5,
-        "note": "25248 votos"
-      },
-      {
-        "open": false,
-        "org": "anthropic",
-        "name": "Claude Opus 5 (High)",
-        "value": 1657,
-        "ci": 5,
-        "note": "26561 votos"
+        "note": "25287 votos"
       },
       {
         "open": true,
@@ -3723,23 +3731,23 @@
         "name": "DeepSeek-V4.1-Flash-20261017 (Max)",
         "value": 1657,
         "ci": 6,
-        "note": "25690 votos"
+        "note": "25621 votos"
       },
       {
         "open": true,
         "org": "mistral",
         "name": "Mistral 5 Flash (max)",
-        "value": 1656,
+        "value": 1657,
         "ci": 14,
-        "note": "2188 votos"
+        "note": "2290 votos"
       },
       {
         "open": false,
-        "org": "tencent",
-        "name": "Hy4",
-        "value": 1652,
-        "ci": 9,
-        "note": "6176 votos"
+        "org": "anthropic",
+        "name": "Claude Opus 5 (High)",
+        "value": 1657,
+        "ci": 5,
+        "note": "26490 votos"
       },
       {
         "open": false,
@@ -3747,7 +3755,15 @@
         "name": "Muse Ember 1.1 (Max)",
         "value": 1652,
         "ci": 11,
-        "note": "3320 votos"
+        "note": "3378 votos"
+      },
+      {
+        "open": false,
+        "org": "tencent",
+        "name": "Hy4",
+        "value": 1652,
+        "ci": 9,
+        "note": "6232 votos"
       },
       {
         "open": false,
@@ -3755,15 +3771,23 @@
         "name": "Muse Spark 1.3 (Max)",
         "value": 1651,
         "ci": 6,
-        "note": "15783 votos"
+        "note": "15806 votos"
       },
       {
         "open": false,
         "org": "meta",
         "name": "Muse Wonder (Max)",
-        "value": 1643,
+        "value": 1644,
         "ci": 8,
-        "note": "8936 votos"
+        "note": "9007 votos"
+      },
+      {
+        "open": false,
+        "org": "xai",
+        "name": "Grok 4.7 (xHigh)",
+        "value": 1641,
+        "ci": 7,
+        "note": "11396 votos"
       },
       {
         "open": true,
@@ -3771,15 +3795,7 @@
         "name": "Inkling 2 Small",
         "value": 1639,
         "ci": 18,
-        "note": "1223 votos"
-      },
-      {
-        "open": false,
-        "org": "xai",
-        "name": "Grok 4.7 (xHigh)",
-        "value": 1639,
-        "ci": 7,
-        "note": "11356 votos"
+        "note": "1224 votos"
       },
       {
         "open": true,
@@ -3787,7 +3803,7 @@
         "name": "MiMo-V2.6-Flash",
         "value": 1636,
         "ci": 7,
-        "note": "11865 votos"
+        "note": "11915 votos"
       },
       {
         "open": true,
@@ -3795,7 +3811,7 @@
         "name": "Hy4 preview",
         "value": 1631,
         "ci": 10,
-        "note": "4539 votos"
+        "note": "4527 votos"
       },
       {
         "open": true,
@@ -3803,47 +3819,39 @@
         "name": "Qwen3.8-Flash-Next",
         "value": 1628,
         "ci": 6,
-        "note": "14290 votos"
+        "note": "14337 votos"
       },
       {
         "open": false,
         "org": "anthropic",
         "name": "Claude Fable 5 (High)",
-        "value": 1626,
+        "value": 1625,
         "ci": 6,
-        "note": "16738 votos"
+        "note": "16693 votos"
       },
       {
         "open": true,
         "org": "xiaomi",
         "name": "MiMo-V2.6-Pro",
-        "value": 1624,
+        "value": 1625,
         "ci": 7,
-        "note": "13255 votos"
+        "note": "13389 votos"
       },
       {
         "open": true,
         "org": "zai",
         "name": "GLM-5.3 (Max)",
-        "value": 1621,
+        "value": 1620,
         "ci": 6,
-        "note": "16093 votos"
+        "note": "16099 votos"
       },
       {
         "open": false,
         "org": "xai",
         "name": "Grok 4.6 (High)",
-        "value": 1618,
+        "value": 1619,
         "ci": 7,
-        "note": "12011 votos"
-      },
-      {
-        "open": false,
-        "org": "meta",
-        "name": "Muse Spark 1.3 (xHigh)",
-        "value": 1617,
-        "ci": 6,
-        "note": "15168 votos"
+        "note": "11965 votos"
       },
       {
         "open": true,
@@ -3851,23 +3859,31 @@
         "name": "Ernie 5.5 Flash Preview",
         "value": 1617,
         "ci": 17,
-        "note": "1352 votos"
+        "note": "1345 votos"
+      },
+      {
+        "open": false,
+        "org": "meta",
+        "name": "Muse Spark 1.3 (xHigh)",
+        "value": 1617,
+        "ci": 6,
+        "note": "15193 votos"
       },
       {
         "open": false,
         "org": "openai",
         "name": "GPT-5.6 Sol (xHigh, Codex Harness)",
-        "value": 1616,
+        "value": 1615,
         "ci": 6,
-        "note": "18662 votos"
+        "note": "18619 votos"
       },
       {
         "open": true,
         "org": "amazon",
         "name": "Ergo",
         "value": 1614,
-        "ci": 13,
-        "note": "2456 votos"
+        "ci": 12,
+        "note": "2549 votos"
       },
       {
         "open": true,
@@ -3875,7 +3891,7 @@
         "name": "GLM-5.3-Flash",
         "value": 1612,
         "ci": 6,
-        "note": "27545 votos"
+        "note": "27635 votos"
       },
       {
         "open": true,
@@ -3883,15 +3899,15 @@
         "name": "GLM-5.2 (Max)",
         "value": 1608,
         "ci": 6,
-        "note": "17723 votos"
+        "note": "17701 votos"
       },
       {
         "open": true,
         "org": "mistral",
         "name": "Mistral 5 Nano (max)",
-        "value": 1606,
-        "ci": 15,
-        "note": "2203 votos"
+        "value": 1607,
+        "ci": 14,
+        "note": "2320 votos"
       },
       {
         "open": false,
@@ -3899,15 +3915,15 @@
         "name": "U2 Flash",
         "value": 1604,
         "ci": 17,
-        "note": "1476 votos"
+        "note": "1475 votos"
       },
       {
         "open": false,
         "org": "anthropic",
         "name": "Claude Haiku 5.5 (High)",
         "value": 1595,
-        "ci": 7,
-        "note": "13489 votos"
+        "ci": 6,
+        "note": "13828 votos"
       },
       {
         "open": true,
@@ -3915,7 +3931,7 @@
         "name": "Qwen3.8-27B",
         "value": 1591,
         "ci": 6,
-        "note": "23264 votos"
+        "note": "23192 votos"
       },
       {
         "open": false,
@@ -3923,7 +3939,7 @@
         "name": "Gemini 3.7 Flash (High)",
         "value": 1589,
         "ci": 6,
-        "note": "14381 votos"
+        "note": "14328 votos"
       },
       {
         "open": false,
@@ -3931,15 +3947,15 @@
         "name": "Gemini 3.8 Flash (High)",
         "value": 1585,
         "ci": 6,
-        "note": "17444 votos"
+        "note": "17487 votos"
       },
       {
         "open": false,
         "org": "meta",
         "name": "Muse Ember 1.0 (Max)",
-        "value": 1583,
+        "value": 1584,
         "ci": 6,
-        "note": "19407 votos"
+        "note": "20570 votos"
       },
       {
         "open": true,
@@ -3955,15 +3971,15 @@
         "name": "DeepSeek-V4-Pro (High, 20260813)",
         "value": 1582,
         "ci": 10,
-        "note": "4573 votos"
+        "note": "4570 votos"
       },
       {
         "open": true,
         "org": "minimax",
         "name": "MiniMax-M3.1-Flash",
-        "value": 1581,
+        "value": 1582,
         "ci": 8,
-        "note": "8198 votos"
+        "note": "8233 votos"
       },
       {
         "open": false,
@@ -3971,7 +3987,7 @@
         "name": "Step 5 Preview (High)",
         "value": 1581,
         "ci": 7,
-        "note": "9903 votos"
+        "note": "9906 votos"
       },
       {
         "open": false,
@@ -3979,31 +3995,31 @@
         "name": "GPT-6 Luna (Max)",
         "value": 1581,
         "ci": 5,
-        "note": "37284 votos"
+        "note": "37163 votos"
       },
       {
         "open": true,
         "org": "tencent",
         "name": "Hy4 Flash",
-        "value": 1576,
+        "value": 1578,
         "ci": 11,
-        "note": "3898 votos"
+        "note": "3986 votos"
       },
       {
         "open": true,
         "org": "mistral",
         "name": "Mistral Large 4",
-        "value": 1569,
+        "value": 1572,
         "ci": 10,
-        "note": "4928 votos"
+        "note": "5011 votos"
       },
       {
         "open": true,
         "org": "alibaba",
         "name": "Qwen4-35B-A3B",
-        "value": 1565,
+        "value": 1564,
         "ci": 19,
-        "note": "1064 votos"
+        "note": "1056 votos"
       },
       {
         "open": true,
@@ -4011,7 +4027,7 @@
         "name": "Inkling 2 Mini",
         "value": 1559,
         "ci": 11,
-        "note": "3535 votos"
+        "note": "3626 votos"
       },
       {
         "open": false,
@@ -4019,15 +4035,7 @@
         "name": "Claude Opus 4.7 (High)",
         "value": 1557,
         "ci": 6,
-        "note": "17446 votos"
-      },
-      {
-        "open": false,
-        "org": "anthropic",
-        "name": "Claude Opus 4.8 (High)",
-        "value": 1556,
-        "ci": 6,
-        "note": "17830 votos"
+        "note": "17439 votos"
       },
       {
         "open": false,
@@ -4035,7 +4043,15 @@
         "name": "Claude Opus 4.7",
         "value": 1556,
         "ci": 6,
-        "note": "17775 votos"
+        "note": "17773 votos"
+      },
+      {
+        "open": false,
+        "org": "anthropic",
+        "name": "Claude Opus 4.8 (High)",
+        "value": 1556,
+        "ci": 6,
+        "note": "17806 votos"
       },
       {
         "open": false,
@@ -4043,15 +4059,15 @@
         "name": "Grok 4.5",
         "value": 1553,
         "ci": 7,
-        "note": "10677 votos"
+        "note": "10662 votos"
       },
       {
         "open": false,
         "org": "anthropic",
         "name": "Claude Opus 4.6 (High)",
-        "value": 1547,
+        "value": 1546,
         "ci": 6,
-        "note": "18898 votos"
+        "note": "18897 votos"
       },
       {
         "open": false,
@@ -4059,7 +4075,7 @@
         "name": "Muse Spark 1.1",
         "value": 1541,
         "ci": 8,
-        "note": "7738 votos"
+        "note": "7734 votos"
       },
       {
         "open": false,
@@ -4067,7 +4083,7 @@
         "name": "Claude Sonnet 5 (High)",
         "value": 1540,
         "ci": 6,
-        "note": "16560 votos"
+        "note": "16529 votos"
       },
       {
         "open": false,
@@ -4075,15 +4091,7 @@
         "name": "Gemini 3.6 Flash (High)",
         "value": 1538,
         "ci": 8,
-        "note": "8413 votos"
-      },
-      {
-        "open": false,
-        "org": "anthropic",
-        "name": "Claude Opus 4.6",
-        "value": 1537,
-        "ci": 5,
-        "note": "20234 votos"
+        "note": "8401 votos"
       },
       {
         "open": false,
@@ -4091,7 +4099,15 @@
         "name": "Claude Opus 4.8",
         "value": 1537,
         "ci": 6,
-        "note": "16780 votos"
+        "note": "16752 votos"
+      },
+      {
+        "open": false,
+        "org": "anthropic",
+        "name": "Claude Opus 4.6",
+        "value": 1537,
+        "ci": 5,
+        "note": "20238 votos"
       },
       {
         "open": false,
@@ -4107,15 +4123,7 @@
         "name": "Claude Sonnet 4.6",
         "value": 1522,
         "ci": 5,
-        "note": "22390 votos"
-      },
-      {
-        "open": true,
-        "org": "meta",
-        "name": "Muse Spark Open (Max)",
-        "value": 1521,
-        "ci": 13,
-        "note": "2405 votos"
+        "note": "22398 votos"
       },
       {
         "open": false,
@@ -4123,23 +4131,31 @@
         "name": "GPT-5.6 Terra (xHigh, Codex Harness)",
         "value": 1521,
         "ci": 6,
-        "note": "15247 votos"
+        "note": "15203 votos"
+      },
+      {
+        "open": true,
+        "org": "meta",
+        "name": "Muse Spark Open (Max)",
+        "value": 1521,
+        "ci": 13,
+        "note": "2399 votos"
       },
       {
         "open": false,
         "org": "openai",
         "name": "GPT-5.6 Luna (xHigh, Codex Harness)",
-        "value": 1519,
+        "value": 1520,
         "ci": 6,
-        "note": "12071 votos"
+        "note": "12042 votos"
       },
       {
         "open": false,
         "org": "bytedance",
         "name": "Seed2.1 Pro Preview",
-        "value": 1517,
+        "value": 1518,
         "ci": 5,
-        "note": "20344 votos"
+        "note": "20380 votos"
       },
       {
         "open": false,
@@ -4147,7 +4163,7 @@
         "name": "Qwen3.7-Max (20260517)",
         "value": 1516,
         "ci": 7,
-        "note": "8675 votos"
+        "note": "8674 votos"
       },
       {
         "open": false,
@@ -4155,7 +4171,7 @@
         "name": "GPT-5.5 (xHigh, Codex Harness)",
         "value": 1512,
         "ci": 6,
-        "note": "15264 votos"
+        "note": "15273 votos"
       },
       {
         "open": true,
@@ -4163,7 +4179,7 @@
         "name": "GLM-5.1",
         "value": 1509,
         "ci": 7,
-        "note": "10443 votos"
+        "note": "10439 votos"
       },
       {
         "open": true,
@@ -4171,7 +4187,7 @@
         "name": "Kimi K2.6",
         "value": 1509,
         "ci": 7,
-        "note": "9944 votos"
+        "note": "9948 votos"
       },
       {
         "open": true,
@@ -4179,15 +4195,15 @@
         "name": "Hy3",
         "value": 1508,
         "ci": 7,
-        "note": "8175 votos"
+        "note": "8153 votos"
       },
       {
         "open": false,
         "org": "google",
         "name": "Gemini 3.5 Flash (High)",
-        "value": 1500,
+        "value": 1499,
         "ci": 7,
-        "note": "9067 votos"
+        "note": "9063 votos"
       },
       {
         "open": false,
@@ -4195,15 +4211,15 @@
         "name": "Claude Opus 4.5 (High, 32K, 20251101)",
         "value": 1494,
         "ci": 8,
-        "note": "10933 votos"
+        "note": "10926 votos"
       },
       {
         "open": false,
         "org": "google",
         "name": "Gemini 3.5 Flash (Medium)",
-        "value": 1490,
+        "value": 1491,
         "ci": 7,
-        "note": "11814 votos"
+        "note": "11791 votos"
       },
       {
         "open": false,
@@ -4211,7 +4227,7 @@
         "name": "GPT-5.5 (High, Codex Harness)",
         "value": 1488,
         "ci": 6,
-        "note": "17475 votos"
+        "note": "17485 votos"
       },
       {
         "open": false,
@@ -4219,7 +4235,7 @@
         "name": "Spark-X2.6",
         "value": 1487,
         "ci": 19,
-        "note": "1160 votos"
+        "note": "1161 votos"
       },
       {
         "open": true,
@@ -4227,23 +4243,23 @@
         "name": "MiniMax-M3",
         "value": 1484,
         "ci": 5,
-        "note": "20787 votos"
+        "note": "20736 votos"
       },
       {
         "open": false,
         "org": "alibaba",
         "name": "Qwen3.6-Max-Preview",
-        "value": 1482,
+        "value": 1481,
         "ci": 13,
-        "note": "2664 votos"
+        "note": "2673 votos"
       },
       {
         "open": true,
         "org": "xiaomi",
         "name": "MiMo-V2.5-Pro",
-        "value": 1479,
+        "value": 1480,
         "ci": 5,
-        "note": "21817 votos"
+        "note": "21784 votos"
       },
       {
         "open": true,
@@ -4251,7 +4267,7 @@
         "name": "Kimi K2.7 Code",
         "value": 1475,
         "ci": 9,
-        "note": "4842 votos"
+        "note": "4843 votos"
       },
       {
         "open": false,
@@ -4259,7 +4275,7 @@
         "name": "Claude Opus 4.5 (20251101)",
         "value": 1469,
         "ci": 7,
-        "note": "13278 votos"
+        "note": "13270 votos"
       },
       {
         "open": true,
@@ -4267,7 +4283,7 @@
         "name": "DeepSeek-V4-Pro Preview (High)",
         "value": 1464,
         "ci": 6,
-        "note": "12844 votos"
+        "note": "12857 votos"
       },
       {
         "open": false,
@@ -4275,7 +4291,7 @@
         "name": "Qwen3.6-Plus",
         "value": 1462,
         "ci": 6,
-        "note": "18139 votos"
+        "note": "18130 votos"
       },
       {
         "open": false,
@@ -4283,7 +4299,7 @@
         "name": "GPT-5.4 (High, Codex Harness)",
         "value": 1462,
         "ci": 19,
-        "note": "1326 votos"
+        "note": "1328 votos"
       },
       {
         "open": false,
@@ -4291,7 +4307,7 @@
         "name": "GPT-5.5 (Codex Harness)",
         "value": 1456,
         "ci": 6,
-        "note": "15439 votos"
+        "note": "15448 votos"
       },
       {
         "open": true,
@@ -4299,7 +4315,7 @@
         "name": "DeepSeek-V4-Pro",
         "value": 1449,
         "ci": 6,
-        "note": "13663 votos"
+        "note": "13675 votos"
       },
       {
         "open": false,
@@ -4307,7 +4323,7 @@
         "name": "Gemini 3.1 Pro Preview",
         "value": 1447,
         "ci": 5,
-        "note": "23669 votos"
+        "note": "23682 votos"
       },
       {
         "open": false,
@@ -4321,9 +4337,9 @@
         "open": false,
         "org": "google",
         "name": "Gemini 3 Pro",
-        "value": 1442,
+        "value": 1441,
         "ci": 9,
-        "note": "13921 votos"
+        "note": "13918 votos"
       },
       {
         "open": false,
@@ -4331,7 +4347,7 @@
         "name": "Gemini 3 Flash",
         "value": 1440,
         "ci": 9,
-        "note": "10766 votos"
+        "note": "10757 votos"
       },
       {
         "open": true,
@@ -4339,7 +4355,7 @@
         "name": "MiMo-V2.5",
         "value": 1438,
         "ci": 6,
-        "note": "14493 votos"
+        "note": "14488 votos"
       },
       {
         "open": true,
@@ -4347,7 +4363,7 @@
         "name": "Beam 1.0 501B A23B",
         "value": 1438,
         "ci": 14,
-        "note": "2447 votos"
+        "note": "2445 votos"
       },
       {
         "open": true,
@@ -4355,7 +4371,7 @@
         "name": "Kimi K2.5 (Thinking)",
         "value": 1436,
         "ci": 5,
-        "note": "19665 votos"
+        "note": "19664 votos"
       },
       {
         "open": true,
@@ -4363,7 +4379,7 @@
         "name": "GLM-4.7",
         "value": 1436,
         "ci": 12,
-        "note": "3974 votos"
+        "note": "3970 votos"
       },
       {
         "open": false,
@@ -4387,7 +4403,7 @@
         "name": "MiMo-V2-Pro",
         "value": 1435,
         "ci": 8,
-        "note": "7133 votos"
+        "note": "7140 votos"
       },
       {
         "open": true,
@@ -4395,7 +4411,7 @@
         "name": "DeepSeek-V4-Flash Preview (High)",
         "value": 1431,
         "ci": 7,
-        "note": "9900 votos"
+        "note": "9905 votos"
       },
       {
         "open": false,
@@ -4403,7 +4419,7 @@
         "name": "GPT-5.2",
         "value": 1419,
         "ci": 23,
-        "note": "1073 votos"
+        "note": "1071 votos"
       },
       {
         "open": false,
@@ -4417,9 +4433,9 @@
         "open": true,
         "org": "thinky",
         "name": "Inkling",
-        "value": 1414,
+        "value": 1415,
         "ci": 6,
-        "note": "16951 votos"
+        "note": "16913 votos"
       },
       {
         "open": true,
@@ -4427,15 +4443,15 @@
         "name": "Inkling-Small",
         "value": 1407,
         "ci": 9,
-        "note": "5170 votos"
+        "note": "5161 votos"
       },
       {
         "open": true,
         "org": "nvidia",
         "name": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
-        "value": 1406,
+        "value": 1407,
         "ci": 9,
-        "note": "8467 votos"
+        "note": "8525 votos"
       },
       {
         "open": false,
@@ -4459,15 +4475,7 @@
         "name": "Qwen3.5-397B-A17B",
         "value": 1400,
         "ci": 5,
-        "note": "20686 votos"
-      },
-      {
-        "open": false,
-        "org": "openai",
-        "name": "GPT-5.4",
-        "value": 1399,
-        "ci": 10,
-        "note": "4595 votos"
+        "note": "20688 votos"
       },
       {
         "open": true,
@@ -4475,7 +4483,15 @@
         "name": "MiniMax-M2.7",
         "value": 1398,
         "ci": 6,
-        "note": "15594 votos"
+        "note": "15586 votos"
+      },
+      {
+        "open": false,
+        "org": "openai",
+        "name": "GPT-5.4",
+        "value": 1398,
+        "ci": 10,
+        "note": "4585 votos"
       },
       {
         "open": false,
@@ -4483,7 +4499,7 @@
         "name": "GPT-5.4 mini (High)",
         "value": 1398,
         "ci": 7,
-        "note": "11717 votos"
+        "note": "11720 votos"
       },
       {
         "open": false,
@@ -4491,7 +4507,7 @@
         "name": "GPT-5.1 (Medium)",
         "value": 1397,
         "ci": 12,
-        "note": "4876 votos"
+        "note": "4874 votos"
       },
       {
         "open": false,
@@ -4499,7 +4515,7 @@
         "name": "Claude Sonnet 4.5 (High, 32K, 20250929)",
         "value": 1394,
         "ci": 8,
-        "note": "13123 votos"
+        "note": "13116 votos"
       },
       {
         "open": false,
@@ -4507,7 +4523,7 @@
         "name": "Claude Opus 4.1 (20250805)",
         "value": 1391,
         "ci": 11,
-        "note": "6868 votos"
+        "note": "6859 votos"
       },
       {
         "open": true,
@@ -4515,7 +4531,7 @@
         "name": "MiniMax-M2.5",
         "value": 1386,
         "ci": 8,
-        "note": "7543 votos"
+        "note": "7540 votos"
       },
       {
         "open": false,
@@ -4523,7 +4539,7 @@
         "name": "Claude Sonnet 4.5 (20250929)",
         "value": 1385,
         "ci": 7,
-        "note": "15554 votos"
+        "note": "15544 votos"
       },
       {
         "open": false,
@@ -4531,7 +4547,7 @@
         "name": "Gemini 3 Flash (Minimal)",
         "value": 1385,
         "ci": 5,
-        "note": "21817 votos"
+        "note": "21835 votos"
       },
       {
         "open": true,
@@ -4539,7 +4555,7 @@
         "name": "MiniMax-M2.1 Preview",
         "value": 1384,
         "ci": 10,
-        "note": "7581 votos"
+        "note": "7576 votos"
       },
       {
         "open": false,
@@ -4547,7 +4563,7 @@
         "name": "Grok 4.20 Beta (Reasoning, 0309)",
         "value": 1377,
         "ci": 6,
-        "note": "15153 votos"
+        "note": "15164 votos"
       },
       {
         "open": false,
@@ -4555,7 +4571,7 @@
         "name": "GPT-5.3-Codex (Codex Harness)",
         "value": 1371,
         "ci": 11,
-        "note": "3620 votos"
+        "note": "3619 votos"
       },
       {
         "open": true,
@@ -4563,7 +4579,7 @@
         "name": "Gemma 4 31B",
         "value": 1371,
         "ci": 6,
-        "note": "16413 votos"
+        "note": "16386 votos"
       },
       {
         "open": false,
@@ -4571,7 +4587,7 @@
         "name": "Solar Pro 4",
         "value": 1370,
         "ci": 11,
-        "note": "4453 votos"
+        "note": "4436 votos"
       },
       {
         "open": true,
@@ -4579,7 +4595,7 @@
         "name": "DeepSeek-V3.2 (Thinking)",
         "value": 1362,
         "ci": 9,
-        "note": "6849 votos"
+        "note": "6843 votos"
       },
       {
         "open": true,
@@ -4587,7 +4603,15 @@
         "name": "Qwen3.5-122B-A10B",
         "value": 1360,
         "ci": 8,
-        "note": "8158 votos"
+        "note": "8164 votos"
+      },
+      {
+        "open": true,
+        "org": "tencent",
+        "name": "Hy3 preview",
+        "value": 1358,
+        "ci": 17,
+        "note": "1419 votos"
       },
       {
         "open": true,
@@ -4595,15 +4619,7 @@
         "name": "Qwen3.5-27B",
         "value": 1358,
         "ci": 8,
-        "note": "7697 votos"
-      },
-      {
-        "open": true,
-        "org": "tencent",
-        "name": "Hy3 preview",
-        "value": 1358,
-        "ci": 18,
-        "note": "1415 votos"
+        "note": "7707 votos"
       },
       {
         "open": false,
@@ -4611,7 +4627,7 @@
         "name": "Grok 4.3",
         "value": 1358,
         "ci": 6,
-        "note": "14579 votos"
+        "note": "14572 votos"
       },
       {
         "open": true,
@@ -4635,7 +4651,7 @@
         "name": "Laguna M.1",
         "value": 1350,
         "ci": 9,
-        "note": "5267 votos"
+        "note": "5263 votos"
       },
       {
         "open": false,
@@ -4643,7 +4659,7 @@
         "name": "GPT-5.1",
         "value": 1343,
         "ci": 9,
-        "note": "10600 votos"
+        "note": "10590 votos"
       },
       {
         "open": true,
@@ -4651,7 +4667,7 @@
         "name": "GLM-4.6",
         "value": 1342,
         "ci": 11,
-        "note": "6711 votos"
+        "note": "6703 votos"
       },
       {
         "open": false,
@@ -4667,7 +4683,7 @@
         "name": "GPT-5.1-Codex",
         "value": 1338,
         "ci": 12,
-        "note": "4960 votos"
+        "note": "4955 votos"
       },
       {
         "open": true,
@@ -4675,7 +4691,7 @@
         "name": "MiMo-V2-Flash (Non-Thinking)",
         "value": 1332,
         "ci": 10,
-        "note": "5621 votos"
+        "note": "5615 votos"
       },
       {
         "open": false,
@@ -4683,7 +4699,7 @@
         "name": "Claude Haiku 4.5 (20251001)",
         "value": 1330,
         "ci": 5,
-        "note": "28567 votos"
+        "note": "28560 votos"
       },
       {
         "open": true,
@@ -4691,7 +4707,7 @@
         "name": "DeepSeek-V3.2",
         "value": 1326,
         "ci": 8,
-        "note": "9281 votos"
+        "note": "9272 votos"
       },
       {
         "open": true,
@@ -4699,7 +4715,7 @@
         "name": "Kimi K2 Thinking Turbo",
         "value": 1322,
         "ci": 8,
-        "note": "12961 votos"
+        "note": "12954 votos"
       },
       {
         "open": true,
@@ -4707,7 +4723,7 @@
         "name": "Laguna XS.2",
         "value": 1304,
         "ci": 11,
-        "note": "4123 votos"
+        "note": "4121 votos"
       },
       {
         "open": true,
@@ -4715,7 +4731,7 @@
         "name": "MiniMax-M2",
         "value": 1299,
         "ci": 11,
-        "note": "6641 votos"
+        "note": "6635 votos"
       },
       {
         "open": true,
@@ -4731,7 +4747,7 @@
         "name": "Qwen3-Coder-480B-A35B-Instruct",
         "value": 1274,
         "ci": 8,
-        "note": "12592 votos"
+        "note": "12586 votos"
       },
       {
         "open": true,
@@ -4739,7 +4755,7 @@
         "name": "DeepSeek-V3.2-Exp",
         "value": 1272,
         "ci": 14,
-        "note": "3930 votos"
+        "note": "3927 votos"
       },
       {
         "open": true,
@@ -4747,7 +4763,7 @@
         "name": "Mistral Medium 3.5",
         "value": 1263,
         "ci": 15,
-        "note": "2257 votos"
+        "note": "2253 votos"
       },
       {
         "open": false,
@@ -4755,7 +4771,7 @@
         "name": "KAT-Coder-Pro V1",
         "value": 1257,
         "ci": 20,
-        "note": "1496 votos"
+        "note": "1493 votos"
       },
       {
         "open": false,
@@ -4763,7 +4779,7 @@
         "name": "Gemini 3.1 Flash-Lite Preview",
         "value": 1256,
         "ci": 7,
-        "note": "14163 votos"
+        "note": "14174 votos"
       },
       {
         "open": true,
@@ -4795,15 +4811,15 @@
         "name": "Grok 4.1 Fast (Reasoning)",
         "value": 1242,
         "ci": 11,
-        "note": "5439 votos"
+        "note": "5433 votos"
       },
       {
         "open": true,
         "org": "arcee-ai",
         "name": "Trinity Large Thinking",
-        "value": 1237,
+        "value": 1236,
         "ci": 20,
-        "note": "1341 votos"
+        "note": "1340 votos"
       },
       {
         "open": true,
@@ -4811,7 +4827,7 @@
         "name": "Mistral Large 3",
         "value": 1234,
         "ci": 26,
-        "note": "819 votos"
+        "note": "814 votos"
       },
       {
         "open": false,
@@ -4825,7 +4841,7 @@
         "open": false,
         "org": "xai",
         "name": "Grok 4.1 (Thinking)",
-        "value": 1217,
+        "value": 1216,
         "ci": 25,
         "note": "954 votos"
       },
@@ -4833,9 +4849,9 @@
         "open": true,
         "org": "mistral",
         "name": "Devstral 2",
-        "value": 1196,
+        "value": 1195,
         "ci": 21,
-        "note": "1174 votos"
+        "note": "1172 votos"
       },
       {
         "open": true,
@@ -4843,7 +4859,7 @@
         "name": "Granite 4.1 8B",
         "value": 1192,
         "ci": 19,
-        "note": "1731 votos"
+        "note": "1744 votos"
       },
       {
         "open": false,
@@ -4867,7 +4883,7 @@
         "name": "Grok 4 Fast (Reasoning)",
         "value": 1159,
         "ci": 27,
-        "note": "741 votos"
+        "note": "740 votos"
       },
       {
         "open": false,
@@ -4881,11 +4897,19 @@
     "arena:vision": [
       {
         "open": false,
+        "org": "openai",
+        "name": "GPT-6.3 Astra (Max)",
+        "value": 1380,
+        "ci": 20,
+        "note": "1080 votos"
+      },
+      {
+        "open": false,
         "org": "anthropic",
         "name": "Claude Fable 5 (High)",
         "value": 1326,
         "ci": 7,
-        "note": "15305 votos"
+        "note": "15297 votos"
       },
       {
         "open": false,
@@ -4893,7 +4917,7 @@
         "name": "Claude Fable 5.1 (Max)",
         "value": 1322,
         "ci": 7,
-        "note": "9094 votos"
+        "note": "9202 votos"
       },
       {
         "open": false,
@@ -4901,31 +4925,31 @@
         "name": "Claude Opus 5.5 (High)",
         "value": 1320,
         "ci": 8,
-        "note": "8226 votos"
+        "note": "8369 votos"
       },
       {
         "open": false,
-        "org": "anthropic",
-        "name": "Claude Opus 5 (High)",
-        "value": 1317,
-        "ci": 6,
-        "note": "19032 votos"
+        "org": "meta",
+        "name": "Muse Wonder (Max)",
+        "value": 1320,
+        "ci": 8,
+        "note": "8464 votos"
       },
       {
         "open": false,
         "org": "google",
         "name": "Gemini 3.8 Flash (High)",
-        "value": 1317,
+        "value": 1318,
         "ci": 7,
-        "note": "15270 votos"
+        "note": "15973 votos"
       },
       {
         "open": false,
         "org": "anthropic",
-        "name": "Claude Opus 4.7",
-        "value": 1316,
+        "name": "Claude Opus 5 (High)",
+        "value": 1318,
         "ci": 6,
-        "note": "27138 votos"
+        "note": "19030 votos"
       },
       {
         "open": false,
@@ -4933,7 +4957,15 @@
         "name": "Claude Opus 4.6 (High)",
         "value": 1315,
         "ci": 6,
-        "note": "21907 votos"
+        "note": "21898 votos"
+      },
+      {
+        "open": false,
+        "org": "anthropic",
+        "name": "Claude Opus 4.7",
+        "value": 1315,
+        "ci": 6,
+        "note": "27253 votos"
       },
       {
         "open": false,
@@ -4941,7 +4973,7 @@
         "name": "Claude Opus 4.7 (High)",
         "value": 1314,
         "ci": 6,
-        "note": "22370 votos"
+        "note": "22352 votos"
       },
       {
         "open": false,
@@ -4949,15 +4981,15 @@
         "name": "Gemini 3.7 Flash (High)",
         "value": 1313,
         "ci": 8,
-        "note": "6662 votos"
+        "note": "6655 votos"
       },
       {
         "open": false,
         "org": "anthropic",
         "name": "Claude Opus 4.6",
-        "value": 1312,
+        "value": 1313,
         "ci": 6,
-        "note": "26343 votos"
+        "note": "26327 votos"
       },
       {
         "open": false,
@@ -4965,31 +4997,31 @@
         "name": "Muse Spark 1.3 (Max)",
         "value": 1308,
         "ci": 7,
-        "note": "12891 votos"
+        "note": "13258 votos"
       },
       {
         "open": false,
         "org": "google",
         "name": "Gemini 3.5 Flash (High)",
         "value": 1307,
-        "ci": 7,
-        "note": "15112 votos"
+        "ci": 6,
+        "note": "15104 votos"
       },
       {
         "open": false,
         "org": "anthropic",
         "name": "Claude Fable 5.2 (Max)",
         "value": 1307,
-        "ci": 11,
-        "note": "4233 votos"
+        "ci": 10,
+        "note": "4532 votos"
       },
       {
         "open": false,
         "org": "google",
         "name": "Gemini 3.5 Flash (Medium)",
-        "value": 1306,
-        "ci": 7,
-        "note": "15173 votos"
+        "value": 1307,
+        "ci": 6,
+        "note": "15167 votos"
       },
       {
         "open": false,
@@ -4997,7 +5029,7 @@
         "name": "Qwen3.8-Max",
         "value": 1306,
         "ci": 7,
-        "note": "12254 votos"
+        "note": "12235 votos"
       },
       {
         "open": false,
@@ -5005,7 +5037,7 @@
         "name": "Muse Spark",
         "value": 1306,
         "ci": 9,
-        "note": "5803 votos"
+        "note": "5797 votos"
       },
       {
         "open": false,
@@ -5013,7 +5045,7 @@
         "name": "Gemini 3 Pro",
         "value": 1305,
         "ci": 7,
-        "note": "13420 votos"
+        "note": "13405 votos"
       },
       {
         "open": false,
@@ -5021,23 +5053,47 @@
         "name": "Muse Spark 1.2 (xHigh)",
         "value": 1303,
         "ci": 14,
-        "note": "1899 votos"
+        "note": "1901 votos"
       },
       {
         "open": false,
         "org": "openai",
         "name": "GPT-5.4 (High)",
-        "value": 1301,
+        "value": 1302,
         "ci": 5,
-        "note": "31609 votos"
+        "note": "31584 votos"
       },
       {
         "open": false,
         "org": "meta",
         "name": "Muse Spark 1.3 (xHigh)",
         "value": 1301,
+        "ci": 6,
+        "note": "16183 votos"
+      },
+      {
+        "open": true,
+        "org": "deepseek",
+        "name": "DeepSeek-V4.1-Flash-20261214 (Max)",
+        "value": 1301,
+        "ci": 20,
+        "note": "1059 votos"
+      },
+      {
+        "open": true,
+        "org": "moonshot",
+        "name": "Kimi K3 (Max)",
+        "value": 1298,
+        "ci": 6,
+        "note": "25995 votos"
+      },
+      {
+        "open": false,
+        "org": "google",
+        "name": "Gemini 3.6 Flash (High)",
+        "value": 1298,
         "ci": 7,
-        "note": "15421 votos"
+        "note": "10165 votos"
       },
       {
         "open": true,
@@ -5045,7 +5101,7 @@
         "name": "GLM-5.3-Flash",
         "value": 1297,
         "ci": 5,
-        "note": "53182 votos"
+        "note": "55931 votos"
       },
       {
         "open": false,
@@ -5053,15 +5109,7 @@
         "name": "Gemini 3.1 Pro Preview",
         "value": 1297,
         "ci": 5,
-        "note": "47636 votos"
-      },
-      {
-        "open": false,
-        "org": "google",
-        "name": "Gemini 3.6 Flash (High)",
-        "value": 1297,
-        "ci": 7,
-        "note": "10167 votos"
+        "note": "47624 votos"
       },
       {
         "open": false,
@@ -5069,7 +5117,7 @@
         "name": "GPT-5.5",
         "value": 1296,
         "ci": 6,
-        "note": "29648 votos"
+        "note": "29639 votos"
       },
       {
         "open": false,
@@ -5077,7 +5125,7 @@
         "name": "GPT-5.5 (High)",
         "value": 1295,
         "ci": 6,
-        "note": "27996 votos"
+        "note": "27962 votos"
       },
       {
         "open": false,
@@ -5085,7 +5133,15 @@
         "name": "Claude Opus 4.8 (High)",
         "value": 1294,
         "ci": 6,
-        "note": "17954 votos"
+        "note": "17955 votos"
+      },
+      {
+        "open": false,
+        "org": "meta",
+        "name": "Muse Ember 1.0 (Max)",
+        "value": 1293,
+        "ci": 10,
+        "note": "5665 votos"
       },
       {
         "open": false,
@@ -5093,15 +5149,7 @@
         "name": "GPT-5.4",
         "value": 1292,
         "ci": 6,
-        "note": "22399 votos"
-      },
-      {
-        "open": false,
-        "org": "meta",
-        "name": "Muse Ember 1.0 (Max)",
-        "value": 1291,
-        "ci": 10,
-        "note": "5324 votos"
+        "note": "22381 votos"
       },
       {
         "open": false,
@@ -5112,12 +5160,20 @@
         "note": "13195 votos"
       },
       {
+        "open": true,
+        "org": "zai",
+        "name": "GLM-5.4 (Max)",
+        "value": 1291,
+        "ci": 11,
+        "note": "3580 votos"
+      },
+      {
         "open": false,
         "org": "xai",
         "name": "Grok 4.5",
         "value": 1288,
         "ci": 7,
-        "note": "13786 votos"
+        "note": "13780 votos"
       },
       {
         "open": false,
@@ -5125,15 +5181,15 @@
         "name": "Claude Opus 4.8",
         "value": 1288,
         "ci": 6,
-        "note": "18410 votos"
+        "note": "18407 votos"
       },
       {
         "open": false,
-        "org": "openai",
-        "name": "GPT-6.1 Sol (Max)",
-        "value": 1285,
-        "ci": 9,
-        "note": "7215 votos"
+        "org": "moonshot",
+        "name": "Kimi K3.2 Flash (Max)",
+        "value": 1288,
+        "ci": 17,
+        "note": "1573 votos"
       },
       {
         "open": false,
@@ -5141,7 +5197,7 @@
         "name": "Gemini 3 Flash",
         "value": 1285,
         "ci": 5,
-        "note": "38496 votos"
+        "note": "38484 votos"
       },
       {
         "open": false,
@@ -5149,7 +5205,15 @@
         "name": "Claude Sonnet 5.5 (xHigh)",
         "value": 1285,
         "ci": 8,
-        "note": "7672 votos"
+        "note": "7809 votos"
+      },
+      {
+        "open": false,
+        "org": "openai",
+        "name": "GPT-6.1 Sol (Max)",
+        "value": 1284,
+        "ci": 8,
+        "note": "7279 votos"
       },
       {
         "open": false,
@@ -5157,7 +5221,7 @@
         "name": "Claude Sonnet 4.6",
         "value": 1283,
         "ci": 6,
-        "note": "26902 votos"
+        "note": "26898 votos"
       },
       {
         "open": true,
@@ -5165,7 +5229,7 @@
         "name": "Kimi K2.6",
         "value": 1282,
         "ci": 7,
-        "note": "16140 votos"
+        "note": "16120 votos"
       },
       {
         "open": false,
@@ -5173,7 +5237,7 @@
         "name": "GPT-5.6 Sol (xHigh)",
         "value": 1282,
         "ci": 7,
-        "note": "12148 votos"
+        "note": "12139 votos"
       },
       {
         "open": false,
@@ -5181,7 +5245,7 @@
         "name": "GPT-6 Astra (Max)",
         "value": 1281,
         "ci": 8,
-        "note": "8542 votos"
+        "note": "8587 votos"
       },
       {
         "open": true,
@@ -5189,7 +5253,7 @@
         "name": "Gemma 4 31B",
         "value": 1279,
         "ci": 5,
-        "note": "41908 votos"
+        "note": "41876 votos"
       },
       {
         "open": false,
@@ -5197,7 +5261,7 @@
         "name": "Qwen3.7-Plus",
         "value": 1277,
         "ci": 6,
-        "note": "14958 votos"
+        "note": "14956 votos"
       },
       {
         "open": true,
@@ -5205,7 +5269,7 @@
         "name": "Qwen3.8-27B",
         "value": 1276,
         "ci": 7,
-        "note": "12308 votos"
+        "note": "12309 votos"
       },
       {
         "open": false,
@@ -5213,7 +5277,7 @@
         "name": "Dola Seed 2.0 Pro",
         "value": 1274,
         "ci": 7,
-        "note": "10866 votos"
+        "note": "10851 votos"
       },
       {
         "open": false,
@@ -5221,7 +5285,7 @@
         "name": "Claude Sonnet 5 (High)",
         "value": 1272,
         "ci": 7,
-        "note": "14555 votos"
+        "note": "14565 votos"
       },
       {
         "open": false,
@@ -5229,15 +5293,15 @@
         "name": "GPT-5.6 Terra (xHigh)",
         "value": 1270,
         "ci": 7,
-        "note": "13048 votos"
+        "note": "13043 votos"
       },
       {
         "open": true,
         "org": "moonshot",
         "name": "Kimi K2.5 (Thinking)",
         "value": 1269,
-        "ci": 6,
-        "note": "27781 votos"
+        "ci": 5,
+        "note": "27771 votos"
       },
       {
         "open": false,
@@ -5245,23 +5309,31 @@
         "name": "Gemini 3.5 Flash-Lite",
         "value": 1269,
         "ci": 7,
-        "note": "10606 votos"
+        "note": "10596 votos"
       },
       {
         "open": false,
         "org": "openai",
         "name": "GPT-5.2 Chat (20260210)",
-        "value": 1267,
+        "value": 1268,
         "ci": 6,
-        "note": "16250 votos"
+        "note": "16242 votos"
       },
       {
         "open": true,
         "org": "xiaomi",
         "name": "MiMo-V2.6-Pro",
+        "value": 1267,
+        "ci": 15,
+        "note": "1776 votos"
+      },
+      {
+        "open": false,
+        "org": "minimax",
+        "name": "MiniMax-M4",
         "value": 1266,
         "ci": 15,
-        "note": "1778 votos"
+        "note": "1939 votos"
       },
       {
         "open": false,
@@ -5269,7 +5341,7 @@
         "name": "Gemini 3 Flash (Minimal)",
         "value": 1266,
         "ci": 5,
-        "note": "36597 votos"
+        "note": "36591 votos"
       },
       {
         "open": false,
@@ -5277,15 +5349,7 @@
         "name": "Grok 4.6 (High)",
         "value": 1265,
         "ci": 8,
-        "note": "8496 votos"
-      },
-      {
-        "open": false,
-        "org": "minimax",
-        "name": "MiniMax-M4",
-        "value": 1264,
-        "ci": 16,
-        "note": "1672 votos"
+        "note": "8492 votos"
       },
       {
         "open": false,
@@ -5293,15 +5357,7 @@
         "name": "Gemini 2.5 Pro",
         "value": 1263,
         "ci": 4,
-        "note": "88310 votos"
-      },
-      {
-        "open": false,
-        "org": "stepfun",
-        "name": "Step 5 Preview",
-        "value": 1263,
-        "ci": 9,
-        "note": "6405 votos"
+        "note": "88285 votos"
       },
       {
         "open": false,
@@ -5309,7 +5365,7 @@
         "name": "Grok 4.20 Beta (Reasoning, 0309)",
         "value": 1262,
         "ci": 6,
-        "note": "26292 votos"
+        "note": "26267 votos"
       },
       {
         "open": true,
@@ -5317,7 +5373,15 @@
         "name": "Qwen3.5-397B-A17B",
         "value": 1262,
         "ci": 5,
-        "note": "33256 votos"
+        "note": "33215 votos"
+      },
+      {
+        "open": false,
+        "org": "stepfun",
+        "name": "Step 5 Preview",
+        "value": 1262,
+        "ci": 9,
+        "note": "6573 votos"
       },
       {
         "open": false,
@@ -5325,7 +5389,7 @@
         "name": "Grok 4.20 Multi-Agent Beta (0309)",
         "value": 1260,
         "ci": 6,
-        "note": "24125 votos"
+        "note": "24113 votos"
       },
       {
         "open": true,
@@ -5333,7 +5397,7 @@
         "name": "Gemma 4 26B A4B",
         "value": 1259,
         "ci": 6,
-        "note": "23548 votos"
+        "note": "23537 votos"
       },
       {
         "open": false,
@@ -5341,15 +5405,7 @@
         "name": "GPT-5.6 Luna (xHigh)",
         "value": 1256,
         "ci": 7,
-        "note": "10890 votos"
-      },
-      {
-        "open": false,
-        "org": "openai",
-        "name": "GPT-6.1 Terra (Max)",
-        "value": 1255,
-        "ci": 9,
-        "note": "5962 votos"
+        "note": "10895 votos"
       },
       {
         "open": true,
@@ -5357,7 +5413,15 @@
         "name": "MiMo-V2.6-Flash",
         "value": 1255,
         "ci": 7,
-        "note": "17848 votos"
+        "note": "19096 votos"
+      },
+      {
+        "open": false,
+        "org": "openai",
+        "name": "GPT-6.1 Terra (Max)",
+        "value": 1255,
+        "ci": 9,
+        "note": "6090 votos"
       },
       {
         "open": false,
@@ -5365,15 +5429,15 @@
         "name": "Gemini 2.5 Flash Preview (09-2025)",
         "value": 1253,
         "ci": 10,
-        "note": "4747 votos"
+        "note": "4746 votos"
       },
       {
         "open": true,
         "org": "moonshot",
         "name": "Kimi K2.5 (Instant)",
-        "value": 1253,
+        "value": 1252,
         "ci": 11,
-        "note": "4073 votos"
+        "note": "4067 votos"
       },
       {
         "open": false,
@@ -5381,15 +5445,7 @@
         "name": "GPT-5.5 Instant",
         "value": 1250,
         "ci": 8,
-        "note": "7519 votos"
-      },
-      {
-        "open": false,
-        "org": "openai",
-        "name": "GPT-5.1 (High)",
-        "value": 1249,
-        "ci": 8,
-        "note": "9742 votos"
+        "note": "7510 votos"
       },
       {
         "open": true,
@@ -5400,12 +5456,28 @@
         "note": "20844 votos"
       },
       {
+        "open": false,
+        "org": "openai",
+        "name": "GPT-6.2 Astra (Max)",
+        "value": 1249,
+        "ci": 10,
+        "note": "4356 votos"
+      },
+      {
+        "open": false,
+        "org": "openai",
+        "name": "GPT-5.1 (High)",
+        "value": 1249,
+        "ci": 8,
+        "note": "9739 votos"
+      },
+      {
         "open": true,
         "org": "xiaomi",
         "name": "MiMo-V2.5",
         "value": 1247,
         "ci": 6,
-        "note": "29091 votos"
+        "note": "29068 votos"
       },
       {
         "open": false,
@@ -5413,7 +5485,7 @@
         "name": "ERNIE-5.0-Preview (1220)",
         "value": 1247,
         "ci": 11,
-        "note": "3312 votos"
+        "note": "3311 votos"
       },
       {
         "open": true,
@@ -5421,7 +5493,7 @@
         "name": "Qwen3-VL-235B-A22B-Instruct",
         "value": 1247,
         "ci": 7,
-        "note": "12608 votos"
+        "note": "12599 votos"
       },
       {
         "open": false,
@@ -5429,7 +5501,7 @@
         "name": "GPT-5.2 (High)",
         "value": 1246,
         "ci": 6,
-        "note": "18788 votos"
+        "note": "18780 votos"
       },
       {
         "open": true,
@@ -5437,7 +5509,7 @@
         "name": "Mistral Large 4",
         "value": 1245,
         "ci": 9,
-        "note": "7331 votos"
+        "note": "7693 votos"
       },
       {
         "open": false,
@@ -5445,7 +5517,7 @@
         "name": "GPT-5.4 mini (High)",
         "value": 1245,
         "ci": 6,
-        "note": "25268 votos"
+        "note": "25260 votos"
       },
       {
         "open": true,
@@ -5453,14 +5525,14 @@
         "name": "Qwen3.5-122B-A10B",
         "value": 1244,
         "ci": 7,
-        "note": "13062 votos"
+        "note": "13050 votos"
       },
       {
         "open": false,
         "org": "openai",
         "name": "ChatGPT-4o Latest (20250326)",
         "value": 1243,
-        "ci": 5,
+        "ci": 6,
         "note": "23260 votos"
       },
       {
@@ -5469,7 +5541,15 @@
         "name": "Gemini 3.1 Flash-Lite Preview",
         "value": 1240,
         "ci": 6,
-        "note": "27218 votos"
+        "note": "27209 votos"
+      },
+      {
+        "open": true,
+        "org": "thinky",
+        "name": "Inkling 2 Small",
+        "value": 1240,
+        "ci": 10,
+        "note": "4929 votos"
       },
       {
         "open": true,
@@ -5477,15 +5557,7 @@
         "name": "Qwen3.5-27B",
         "value": 1239,
         "ci": 5,
-        "note": "30934 votos"
-      },
-      {
-        "open": true,
-        "org": "thinky",
-        "name": "Inkling 2 Small",
-        "value": 1237,
-        "ci": 10,
-        "note": "4559 votos"
+        "note": "30926 votos"
       },
       {
         "open": true,
@@ -5493,7 +5565,15 @@
         "name": "Inkling-Small",
         "value": 1236,
         "ci": 8,
-        "note": "9125 votos"
+        "note": "9128 votos"
+      },
+      {
+        "open": true,
+        "org": "mistral",
+        "name": "Mistral 5 Flash (max)",
+        "value": 1236,
+        "ci": 13,
+        "note": "3374 votos"
       },
       {
         "open": false,
@@ -5501,7 +5581,7 @@
         "name": "Gemini 2.5 Flash",
         "value": 1235,
         "ci": 4,
-        "note": "59737 votos"
+        "note": "59726 votos"
       },
       {
         "open": false,
@@ -5517,15 +5597,7 @@
         "name": "GPT-6 Sol (Max)",
         "value": 1232,
         "ci": 8,
-        "note": "8569 votos"
-      },
-      {
-        "open": true,
-        "org": "mistral",
-        "name": "Mistral 5 Flash (max)",
-        "value": 1232,
-        "ci": 13,
-        "note": "2957 votos"
+        "note": "8633 votos"
       },
       {
         "open": false,
@@ -5533,7 +5605,7 @@
         "name": "GPT-5 Chat",
         "value": 1232,
         "ci": 7,
-        "note": "39780 votos"
+        "note": "39774 votos"
       },
       {
         "open": false,
@@ -5541,23 +5613,15 @@
         "name": "Grok 4.7 (xHigh)",
         "value": 1231,
         "ci": 7,
-        "note": "11243 votos"
+        "note": "11553 votos"
       },
       {
         "open": false,
         "org": "xai",
         "name": "Grok 4.3",
-        "value": 1228,
+        "value": 1229,
         "ci": 6,
-        "note": "28880 votos"
-      },
-      {
-        "open": false,
-        "org": "openai",
-        "name": "GPT-5.2",
-        "value": 1228,
-        "ci": 6,
-        "note": "19871 votos"
+        "note": "28867 votos"
       },
       {
         "open": false,
@@ -5565,7 +5629,15 @@
         "name": "MiMo-V2-Omni",
         "value": 1228,
         "ci": 7,
-        "note": "10534 votos"
+        "note": "10521 votos"
+      },
+      {
+        "open": false,
+        "org": "openai",
+        "name": "GPT-5.2",
+        "value": 1228,
+        "ci": 6,
+        "note": "19855 votos"
       },
       {
         "open": true,
@@ -5573,7 +5645,7 @@
         "name": "Mistral Medium 3.5",
         "value": 1222,
         "ci": 9,
-        "note": "5278 votos"
+        "note": "5272 votos"
       },
       {
         "open": true,
@@ -5581,7 +5653,7 @@
         "name": "Mistral Large 3",
         "value": 1221,
         "ci": 7,
-        "note": "9956 votos"
+        "note": "9950 votos"
       },
       {
         "open": false,
@@ -5589,15 +5661,15 @@
         "name": "o3 (2025-04-16)",
         "value": 1214,
         "ci": 7,
-        "note": "45439 votos"
+        "note": "45431 votos"
       },
       {
         "open": false,
         "org": "openai",
         "name": "GPT-6 Luna (Max)",
-        "value": 1213,
+        "value": 1214,
         "ci": 7,
-        "note": "11338 votos"
+        "note": "11464 votos"
       },
       {
         "open": false,
@@ -5611,17 +5683,9 @@
         "open": false,
         "org": "openai",
         "name": "GPT-4.1 (2025-04-14)",
-        "value": 1210,
+        "value": 1211,
         "ci": 7,
-        "note": "40888 votos"
-      },
-      {
-        "open": false,
-        "org": "xai",
-        "name": "Grok 4 (0709)",
-        "value": 1210,
-        "ci": 7,
-        "note": "30074 votos"
+        "note": "40881 votos"
       },
       {
         "open": true,
@@ -5629,7 +5693,15 @@
         "name": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
         "value": 1210,
         "ci": 8,
-        "note": "10125 votos"
+        "note": "10153 votos"
+      },
+      {
+        "open": false,
+        "org": "xai",
+        "name": "Grok 4 (0709)",
+        "value": 1210,
+        "ci": 7,
+        "note": "30068 votos"
       },
       {
         "open": false,
@@ -5637,7 +5709,7 @@
         "name": "GPT-5 (High)",
         "value": 1208,
         "ci": 7,
-        "note": "34295 votos"
+        "note": "34288 votos"
       },
       {
         "open": true,
@@ -5653,7 +5725,7 @@
         "name": "GPT-5 mini (High)",
         "value": 1202,
         "ci": 8,
-        "note": "28841 votos"
+        "note": "28837 votos"
       },
       {
         "open": false,
@@ -5661,23 +5733,23 @@
         "name": "Grok 4.1 Fast (Reasoning)",
         "value": 1202,
         "ci": 7,
-        "note": "13218 votos"
-      },
-      {
-        "open": true,
-        "org": "mistral",
-        "name": "Mistral 5 Nano (max)",
-        "value": 1200,
-        "ci": 13,
-        "note": "3003 votos"
+        "note": "13208 votos"
       },
       {
         "open": false,
         "org": "google",
         "name": "Gemini 2.5 Flash-Lite Preview (Non-Thinking, 09-2025)",
         "value": 1198,
-        "ci": 9,
-        "note": "4821 votos"
+        "ci": 10,
+        "note": "4816 votos"
+      },
+      {
+        "open": true,
+        "org": "mistral",
+        "name": "Mistral 5 Nano (max)",
+        "value": 1197,
+        "ci": 13,
+        "note": "3446 votos"
       },
       {
         "open": false,
@@ -5685,7 +5757,7 @@
         "name": "GPT-5.4 nano (High)",
         "value": 1195,
         "ci": 6,
-        "note": "25152 votos"
+        "note": "25142 votos"
       },
       {
         "open": false,
@@ -5701,7 +5773,7 @@
         "name": "o4-mini (2025-04-16)",
         "value": 1194,
         "ci": 7,
-        "note": "41215 votos"
+        "note": "41213 votos"
       },
       {
         "open": false,
@@ -5725,7 +5797,7 @@
         "name": "Gemini 2.5 Flash-Lite Preview (Thinking, 06-17)",
         "value": 1187,
         "ci": 7,
-        "note": "35821 votos"
+        "note": "35820 votos"
       },
       {
         "open": false,
@@ -5740,16 +5812,16 @@
         "org": "openai",
         "name": "GPT-4.1 mini (2025-04-14)",
         "value": 1181,
-        "ci": 7,
-        "note": "40103 votos"
+        "ci": 8,
+        "note": "40099 votos"
       },
       {
         "open": true,
         "org": "thinky",
         "name": "Inkling 2 Mini",
-        "value": 1180,
+        "value": 1181,
         "ci": 10,
-        "note": "4575 votos"
+        "note": "4918 votos"
       },
       {
         "open": false,
@@ -5765,7 +5837,7 @@
         "name": "Hunyuan Vision 1.5 Thinking",
         "value": 1179,
         "ci": 12,
-        "note": "2406 votos"
+        "note": "2405 votos"
       },
       {
         "open": true,
@@ -5773,7 +5845,7 @@
         "name": "Step-3",
         "value": 1176,
         "ci": 12,
-        "note": "3182 votos"
+        "note": "3183 votos"
       },
       {
         "open": false,
@@ -5789,7 +5861,7 @@
         "name": "Claude Sonnet 4 (20250514)",
         "value": 1175,
         "ci": 14,
-        "note": "1801 votos"
+        "note": "1800 votos"
       },
       {
         "open": false,
@@ -5797,15 +5869,15 @@
         "name": "Mistral Medium 3.1 (2508)",
         "value": 1172,
         "ci": 6,
-        "note": "41428 votos"
+        "note": "41421 votos"
       },
       {
         "open": false,
         "org": "anthropic",
         "name": "Claude 3.7 Sonnet (Thinking 32K, 20250219)",
-        "value": 1169,
+        "value": 1168,
         "ci": 16,
-        "note": "1431 votos"
+        "note": "1430 votos"
       },
       {
         "open": false,
@@ -5819,9 +5891,9 @@
         "open": true,
         "org": "google",
         "name": "Gemma 3 27B IT",
-        "value": 1165,
+        "value": 1164,
         "ci": 8,
-        "note": "16910 votos"
+        "note": "16904 votos"
       },
       {
         "open": true,
@@ -5845,7 +5917,7 @@
         "name": "GPT-5 nano (High)",
         "value": 1159,
         "ci": 11,
-        "note": "3913 votos"
+        "note": "3912 votos"
       },
       {
         "open": false,
@@ -5861,7 +5933,7 @@
         "name": "Mistral Medium 3 (2505)",
         "value": 1157,
         "ci": 8,
-        "note": "10755 votos"
+        "note": "10752 votos"
       },
       {
         "open": true,
@@ -5869,7 +5941,7 @@
         "name": "GLM-4.5V",
         "value": 1154,
         "ci": 12,
-        "note": "3233 votos"
+        "note": "3235 votos"
       },
       {
         "open": true,
@@ -5901,7 +5973,7 @@
         "name": "Llama 4 Maverick 17B 128E Instruct",
         "value": 1142,
         "ci": 9,
-        "note": "6905 votos"
+        "note": "6906 votos"
       },
       {
         "open": false,
@@ -5915,7 +5987,7 @@
         "open": false,
         "org": "openai",
         "name": "GPT-4o (2024-05-13)",
-        "value": 1137,
+        "value": 1136,
         "ci": 9,
         "note": "23273 votos"
       },
@@ -5925,7 +5997,7 @@
         "name": "Mistral Small 3.1 24B Instruct (2503)",
         "value": 1136,
         "ci": 8,
-        "note": "28418 votos"
+        "note": "28416 votos"
       },
       {
         "open": false,
@@ -5957,7 +6029,7 @@
         "name": "Llama 4 Scout 17B 16E Instruct",
         "value": 1119,
         "ci": 9,
-        "note": "6427 votos"
+        "note": "6426 votos"
       },
       {
         "open": true,
@@ -5981,7 +6053,7 @@
         "name": "Claude 3.5 Haiku (20241022)",
         "value": 1092,
         "ci": 16,
-        "note": "1397 votos"
+        "note": "1396 votos"
       },
       {
         "open": false,
@@ -6013,13 +6085,13 @@
         "name": "Molmo 2 8B",
         "value": 1081,
         "ci": 20,
-        "note": "1178 votos"
+        "note": "1179 votos"
       },
       {
         "open": false,
         "org": "openai",
         "name": "GPT-4o mini (2024-07-18)",
-        "value": 1066,
+        "value": 1065,
         "ci": 8,
         "note": "17341 votos"
       },
@@ -6243,7 +6315,7 @@
         "open": true,
         "org": "openbmb",
         "name": "MiniCPM-V 2.6",
-        "value": 912,
+        "value": 911,
         "ci": 16,
         "note": "1987 votos"
       },
