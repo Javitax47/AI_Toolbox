@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "v": 2,
   "boards": {
     "arena:text": [
@@ -6397,17 +6397,17 @@
         "open": false,
         "org": "openai",
         "name": "GPT-Image-2.5 Sunburst",
-        "value": 1428,
+        "value": 1429,
         "ci": 4,
-        "note": "106442 votos"
+        "note": "115230 votos"
       },
       {
         "open": false,
         "org": "openai",
         "name": "GPT-Image-2.6 Sunburst (Medium)",
-        "value": 1415,
-        "ci": 6,
-        "note": "27810 votos"
+        "value": 1416,
+        "ci": 7,
+        "note": "30255 votos"
       },
       {
         "open": false,
@@ -6415,7 +6415,7 @@
         "name": "GPT-Image-2.5 Flare",
         "value": 1399,
         "ci": 4,
-        "note": "105176 votos"
+        "note": "113898 votos"
       },
       {
         "open": false,
@@ -6423,15 +6423,7 @@
         "name": "GPT-Image-2 (Medium)",
         "value": 1380,
         "ci": 4,
-        "note": "124549 votos"
-      },
-      {
-        "open": false,
-        "org": "microsoft-ai",
-        "name": "MAI-Image-2.7",
-        "value": 1378,
-        "ci": 9,
-        "note": "6846 votos"
+        "note": "125731 votos"
       },
       {
         "open": false,
@@ -6439,23 +6431,39 @@
         "name": "GPT-Image-2.6 Flare (Medium)",
         "value": 1376,
         "ci": 6,
-        "note": "27625 votos"
+        "note": "30100 votos"
+      },
+      {
+        "open": false,
+        "org": "microsoft-ai",
+        "name": "MAI-Image-2.7",
+        "value": 1374,
+        "ci": 9,
+        "note": "8576 votos"
       },
       {
         "open": false,
         "org": "meta",
         "name": "Muse Image 2",
-        "value": 1368,
-        "ci": 8,
-        "note": "7059 votos"
+        "value": 1365,
+        "ci": 9,
+        "note": "11099 votos"
+      },
+      {
+        "open": false,
+        "org": "alibaba",
+        "name": "Qwen-Image-3.5",
+        "value": 1338,
+        "ci": 16,
+        "note": "3003 votos"
       },
       {
         "open": false,
         "org": "google",
         "name": "Gemini Nano Banana 3",
-        "value": 1341,
+        "value": 1338,
         "ci": 9,
-        "note": "9072 votos"
+        "note": "15426 votos"
       },
       {
         "open": false,
@@ -6463,29 +6471,29 @@
         "name": "MAI-Image-2.6",
         "value": 1329,
         "ci": 5,
-        "note": "43415 votos"
+        "note": "43306 votos"
       },
       {
         "open": false,
         "org": "xai",
         "name": "Grok Imagine Image 2.0",
-        "value": 1318,
+        "value": 1317,
         "ci": 7,
-        "note": "9871 votos"
+        "note": "9866 votos"
       },
       {
         "open": false,
         "org": "google",
         "name": "Gemini Nano Banana 2.1",
-        "value": 1303,
+        "value": 1302,
         "ci": 4,
-        "note": "79986 votos"
+        "note": "103774 votos"
       },
       {
         "open": false,
         "org": "reve",
         "name": "Reve 2.1",
-        "value": 1302,
+        "value": 1301,
         "ci": 8,
         "note": "7902 votos"
       },
@@ -6493,17 +6501,17 @@
         "open": false,
         "org": "bytedance",
         "name": "Seedream 5.5",
-        "value": 1294,
+        "value": 1293,
         "ci": 7,
-        "note": "19252 votos"
+        "note": "25242 votos"
       },
       {
         "open": false,
         "org": "xai",
         "name": "Grok Imagine Image 2.0 (20260801)",
-        "value": 1288,
-        "ci": 4,
-        "note": "58658 votos"
+        "value": 1289,
+        "ci": 5,
+        "note": "64684 votos"
       },
       {
         "open": false,
@@ -6511,7 +6519,7 @@
         "name": "Reve 2.0",
         "value": 1268,
         "ci": 6,
-        "note": "15238 votos"
+        "note": "15221 votos"
       },
       {
         "open": false,
@@ -6519,23 +6527,23 @@
         "name": "Muse Image",
         "value": 1265,
         "ci": 4,
-        "note": "75738 votos"
+        "note": "79197 votos"
       },
       {
         "open": false,
         "org": "google",
         "name": "Gemini 3.1 Flash Image (nano-banana-2, Web Search)",
-        "value": 1256,
+        "value": 1257,
         "ci": 4,
-        "note": "103849 votos"
+        "note": "109902 votos"
       },
       {
         "open": false,
         "org": "alibaba",
         "name": "Qwen-Image-3.0-Pro",
-        "value": 1253,
+        "value": 1254,
         "ci": 7,
-        "note": "10910 votos"
+        "note": "10896 votos"
       },
       {
         "open": false,
@@ -6543,23 +6551,23 @@
         "name": "MAI-Image-2.5",
         "value": 1253,
         "ci": 4,
-        "note": "58898 votos"
+        "note": "58862 votos"
       },
       {
         "open": false,
         "org": "google",
         "name": "Gemini 3.1 Flash-Lite Image (nano-banana-2-lite)",
-        "value": 1249,
+        "value": 1250,
         "ci": 6,
-        "note": "17117 votos"
+        "note": "17101 votos"
       },
       {
         "open": false,
         "org": "bytedance",
         "name": "Seedream 5.0 Pro",
         "value": 1247,
-        "ci": 3,
-        "note": "132100 votos"
+        "ci": 4,
+        "note": "137747 votos"
       },
       {
         "open": false,
@@ -6567,7 +6575,7 @@
         "name": "Gemini 3 Pro Image (nano-banana-pro, 2K)",
         "value": 1246,
         "ci": 3,
-        "note": "184417 votos"
+        "note": "184234 votos"
       },
       {
         "open": false,
@@ -6575,7 +6583,7 @@
         "name": "GPT-Image-1.5 (High Fidelity)",
         "value": 1236,
         "ci": 3,
-        "note": "168892 votos"
+        "note": "168749 votos"
       },
       {
         "open": false,
@@ -6583,7 +6591,7 @@
         "name": "Gemini 3 Pro Image Preview (nano-banana-pro)",
         "value": 1231,
         "ci": 5,
-        "note": "83682 votos"
+        "note": "83639 votos"
       },
       {
         "open": true,
@@ -6591,23 +6599,23 @@
         "name": "Qwen-Image-2.1",
         "value": 1227,
         "ci": 6,
-        "note": "17742 votos"
+        "note": "17720 votos"
       },
       {
         "open": true,
         "org": "minimax",
         "name": "MiniMax H3-Image",
-        "value": 1200,
+        "value": 1199,
         "ci": 11,
-        "note": "3295 votos"
+        "note": "3286 votos"
       },
       {
         "open": true,
         "org": "ideogram",
         "name": "Ideogram 4.0 (Quality)",
-        "value": 1196,
+        "value": 1194,
         "ci": 3,
-        "note": "101340 votos"
+        "note": "107277 votos"
       },
       {
         "open": false,
@@ -6615,7 +6623,7 @@
         "name": "Qwen-Image-2.0-Pro (2026-06-22)",
         "value": 1190,
         "ci": 6,
-        "note": "12619 votos"
+        "note": "12616 votos"
       },
       {
         "open": false,
@@ -6623,7 +6631,7 @@
         "name": "UNI-1.1 Max",
         "value": 1188,
         "ci": 6,
-        "note": "13666 votos"
+        "note": "13657 votos"
       },
       {
         "open": false,
@@ -6631,7 +6639,7 @@
         "name": "MAI-Image-2",
         "value": 1183,
         "ci": 5,
-        "note": "50225 votos"
+        "note": "50192 votos"
       },
       {
         "open": false,
@@ -6639,7 +6647,7 @@
         "name": "UNI-1.1",
         "value": 1181,
         "ci": 4,
-        "note": "74499 votos"
+        "note": "74354 votos"
       },
       {
         "open": false,
@@ -6647,7 +6655,7 @@
         "name": "Recraft V4.1 Utility Pro",
         "value": 1170,
         "ci": 11,
-        "note": "2544 votos"
+        "note": "2540 votos"
       },
       {
         "open": false,
@@ -6655,15 +6663,15 @@
         "name": "Grok Imagine Image",
         "value": 1169,
         "ci": 3,
-        "note": "321288 votos"
+        "note": "333098 votos"
       },
       {
         "open": true,
         "org": "nvidia",
         "name": "Cosmos3-Super-Text2Image (Agentic)",
-        "value": 1165,
+        "value": 1164,
         "ci": 7,
-        "note": "10100 votos"
+        "note": "10103 votos"
       },
       {
         "open": false,
@@ -6671,7 +6679,7 @@
         "name": "FLUX.2 [max]",
         "value": 1161,
         "ci": 4,
-        "note": "120119 votos"
+        "note": "120047 votos"
       },
       {
         "open": false,
@@ -6679,15 +6687,15 @@
         "name": "Grok Imagine Image Pro",
         "value": 1160,
         "ci": 4,
-        "note": "96629 votos"
+        "note": "96554 votos"
       },
       {
         "open": false,
         "org": "bfl",
         "name": "FLUX.2 [flex]",
-        "value": 1157,
+        "value": 1156,
         "ci": 3,
-        "note": "152523 votos"
+        "note": "152397 votos"
       },
       {
         "open": false,
@@ -6695,7 +6703,7 @@
         "name": "Reve v1.5",
         "value": 1154,
         "ci": 4,
-        "note": "38365 votos"
+        "note": "38331 votos"
       },
       {
         "open": false,
@@ -6703,23 +6711,23 @@
         "name": "FLUX.2 [pro]",
         "value": 1153,
         "ci": 3,
-        "note": "218419 votos"
+        "note": "218267 votos"
       },
       {
         "open": true,
         "org": "tencent",
         "name": "HunyuanImage 3.0",
-        "value": 1152,
+        "value": 1151,
         "ci": 3,
-        "note": "174886 votos"
+        "note": "174819 votos"
       },
       {
         "open": true,
         "org": "nvidia",
         "name": "Cosmos3-Super-Text2Image",
-        "value": 1149,
+        "value": 1148,
         "ci": 6,
-        "note": "17379 votos"
+        "note": "17360 votos"
       },
       {
         "open": false,
@@ -6727,7 +6735,7 @@
         "name": "Gemini 2.5 Flash Image Preview (nano-banana)",
         "value": 1148,
         "ci": 2,
-        "note": "892666 votos"
+        "note": "892199 votos"
       },
       {
         "open": false,
@@ -6735,7 +6743,7 @@
         "name": "Seedream 4.5",
         "value": 1148,
         "ci": 3,
-        "note": "311298 votos"
+        "note": "310995 votos"
       },
       {
         "open": false,
@@ -6743,7 +6751,7 @@
         "name": "Imagen 4 Ultra (generate-001)",
         "value": 1146,
         "ci": 4,
-        "note": "385422 votos"
+        "note": "385316 votos"
       },
       {
         "open": true,
@@ -6751,7 +6759,7 @@
         "name": "FLUX.2 [dev]",
         "value": 1145,
         "ci": 4,
-        "note": "75507 votos"
+        "note": "75437 votos"
       },
       {
         "open": false,
@@ -6759,7 +6767,7 @@
         "name": "Seedream 5.0 Lite",
         "value": 1142,
         "ci": 3,
-        "note": "168670 votos"
+        "note": "174320 votos"
       },
       {
         "open": false,
@@ -6767,7 +6775,7 @@
         "name": "Wan 2.6",
         "value": 1139,
         "ci": 3,
-        "note": "258950 votos"
+        "note": "258627 votos"
       },
       {
         "open": false,
@@ -6775,7 +6783,15 @@
         "name": "Seedream 4.0 (2K)",
         "value": 1138,
         "ci": 7,
-        "note": "12256 votos"
+        "note": "12253 votos"
+      },
+      {
+        "open": false,
+        "org": "krea",
+        "name": "Krea 2 Medium",
+        "value": 1133,
+        "ci": 4,
+        "note": "106190 votos"
       },
       {
         "open": false,
@@ -6783,15 +6799,7 @@
         "name": "Recraft V4.1 Pro",
         "value": 1131,
         "ci": 11,
-        "note": "2724 votos"
-      },
-      {
-        "open": false,
-        "org": "krea",
-        "name": "Krea 2 Medium",
-        "value": 1131,
-        "ci": 4,
-        "note": "100247 votos"
+        "note": "2720 votos"
       },
       {
         "open": false,
@@ -6799,7 +6807,7 @@
         "name": "Imagen 4 (generate-001)",
         "value": 1128,
         "ci": 3,
-        "note": "532438 votos"
+        "note": "532260 votos"
       },
       {
         "open": true,
@@ -6807,7 +6815,7 @@
         "name": "Qwen-Image (2512)",
         "value": 1124,
         "ci": 4,
-        "note": "94998 votos"
+        "note": "94943 votos"
       },
       {
         "open": false,
@@ -6815,7 +6823,7 @@
         "name": "Recraft V4",
         "value": 1117,
         "ci": 3,
-        "note": "178276 votos"
+        "note": "184114 votos"
       },
       {
         "open": false,
@@ -6823,7 +6831,7 @@
         "name": "Wan 2.5 Preview",
         "value": 1117,
         "ci": 3,
-        "note": "283164 votos"
+        "note": "282923 votos"
       },
       {
         "open": false,
@@ -6831,7 +6839,7 @@
         "name": "Seedream 4.0 (fal)",
         "value": 1116,
         "ci": 7,
-        "note": "11694 votos"
+        "note": "11689 votos"
       },
       {
         "open": false,
@@ -6839,7 +6847,7 @@
         "name": "GPT-Image-1",
         "value": 1115,
         "ci": 3,
-        "note": "265532 votos"
+        "note": "265412 votos"
       },
       {
         "open": true,
@@ -6847,7 +6855,7 @@
         "name": "Krea 2 Turbo",
         "value": 1115,
         "ci": 4,
-        "note": "63369 votos"
+        "note": "63279 votos"
       },
       {
         "open": true,
@@ -6855,15 +6863,15 @@
         "name": "HiDream-O1-Image",
         "value": 1114,
         "ci": 4,
-        "note": "75572 votos"
+        "note": "75459 votos"
       },
       {
         "open": false,
         "org": "krea",
         "name": "Krea 2 Large",
-        "value": 1114,
+        "value": 1113,
         "ci": 4,
-        "note": "67668 votos"
+        "note": "67569 votos"
       },
       {
         "open": false,
@@ -6871,7 +6879,7 @@
         "name": "Seedream 4.0 (High Res, fal)",
         "value": 1113,
         "ci": 3,
-        "note": "177996 votos"
+        "note": "177893 votos"
       },
       {
         "open": false,
@@ -6879,7 +6887,7 @@
         "name": "GPT-Image-1 mini",
         "value": 1109,
         "ci": 3,
-        "note": "167354 votos"
+        "note": "167266 votos"
       },
       {
         "open": false,
@@ -6887,7 +6895,7 @@
         "name": "Wan 2.7 Image Pro",
         "value": 1103,
         "ci": 5,
-        "note": "29725 votos"
+        "note": "29713 votos"
       },
       {
         "open": false,
@@ -6895,7 +6903,7 @@
         "name": "Wan 2.7 Image",
         "value": 1100,
         "ci": 5,
-        "note": "30161 votos"
+        "note": "30146 votos"
       },
       {
         "open": false,
@@ -6903,15 +6911,15 @@
         "name": "Recraft V4.1 Flash V2",
         "value": 1099,
         "ci": 4,
-        "note": "96023 votos"
+        "note": "153281 votos"
       },
       {
         "open": false,
         "org": "recraft",
         "name": "Recraft V4.1 Flash",
-        "value": 1099,
+        "value": 1098,
         "ci": 8,
-        "note": "5917 votos"
+        "note": "5915 votos"
       },
       {
         "open": false,
@@ -6919,15 +6927,15 @@
         "name": "MAI-Image-1",
         "value": 1093,
         "ci": 4,
-        "note": "96002 votos"
+        "note": "95936 votos"
       },
       {
         "open": true,
         "org": "alibaba",
         "name": "Z-Image-Turbo",
-        "value": 1081,
+        "value": 1082,
         "ci": 5,
-        "note": "24033 votos"
+        "note": "24008 votos"
       },
       {
         "open": false,
@@ -6935,7 +6943,7 @@
         "name": "Seedream 3.0",
         "value": 1081,
         "ci": 5,
-        "note": "36143 votos"
+        "note": "36128 votos"
       },
       {
         "open": false,
@@ -6943,7 +6951,7 @@
         "name": "FLUX.1 Kontext [max]",
         "value": 1075,
         "ci": 3,
-        "note": "65231 votos"
+        "note": "65230 votos"
       },
       {
         "open": true,
@@ -6951,7 +6959,7 @@
         "name": "FLUX.2 [klein] 9B",
         "value": 1070,
         "ci": 3,
-        "note": "146722 votos"
+        "note": "146636 votos"
       },
       {
         "open": true,
@@ -6959,7 +6967,7 @@
         "name": "Qwen-Image (Prompt Extend)",
         "value": 1062,
         "ci": 3,
-        "note": "705394 votos"
+        "note": "705054 votos"
       },
       {
         "open": false,
@@ -6967,7 +6975,7 @@
         "name": "FLUX.1 Kontext [pro]",
         "value": 1059,
         "ci": 3,
-        "note": "329557 votos"
+        "note": "329434 votos"
       },
       {
         "open": true,
@@ -6975,7 +6983,7 @@
         "name": "Qwen-Image",
         "value": 1057,
         "ci": 3,
-        "note": "84246 votos"
+        "note": "84228 votos"
       },
       {
         "open": false,
@@ -6983,7 +6991,7 @@
         "name": "Imagen 3 (generate-002)",
         "value": 1057,
         "ci": 3,
-        "note": "358101 votos"
+        "note": "358047 votos"
       },
       {
         "open": false,
@@ -6991,7 +6999,7 @@
         "name": "Ideogram 3.0 (Quality)",
         "value": 1049,
         "ci": 4,
-        "note": "115596 votos"
+        "note": "115554 votos"
       },
       {
         "open": false,
@@ -6999,7 +7007,7 @@
         "name": "Luma Photon",
         "value": 1036,
         "ci": 4,
-        "note": "127680 votos"
+        "note": "127636 votos"
       },
       {
         "open": false,
@@ -7007,7 +7015,7 @@
         "name": "P-Image",
         "value": 1033,
         "ci": 4,
-        "note": "106907 votos"
+        "note": "106843 votos"
       },
       {
         "open": true,
@@ -7015,7 +7023,7 @@
         "name": "FLUX.2 [klein] 4B",
         "value": 1030,
         "ci": 3,
-        "note": "148297 votos"
+        "note": "148213 votos"
       },
       {
         "open": false,
@@ -7023,7 +7031,7 @@
         "name": "Runway Gen-4",
         "value": 1024,
         "ci": 5,
-        "note": "53024 votos"
+        "note": "52981 votos"
       },
       {
         "open": false,
@@ -7031,7 +7039,7 @@
         "name": "Recraft V3",
         "value": 1022,
         "ci": 4,
-        "note": "192725 votos"
+        "note": "192664 votos"
       },
       {
         "open": false,
@@ -7055,7 +7063,7 @@
         "name": "Lucid Origin",
         "value": 1013,
         "ci": 3,
-        "note": "284438 votos"
+        "note": "284344 votos"
       },
       {
         "open": true,
@@ -7063,7 +7071,7 @@
         "name": "GLM-Image",
         "value": 1012,
         "ci": 9,
-        "note": "4750 votos"
+        "note": "4747 votos"
       },
       {
         "open": false,
@@ -7071,7 +7079,7 @@
         "name": "Gemini 2.0 Flash Preview Image Generation",
         "value": 976,
         "ci": 4,
-        "note": "255245 votos"
+        "note": "255203 votos"
       },
       {
         "open": true,
@@ -7087,7 +7095,7 @@
         "name": "DALL-E 3",
         "value": 968,
         "ci": 4,
-        "note": "238039 votos"
+        "note": "237998 votos"
       },
       {
         "open": true,
@@ -7095,7 +7103,7 @@
         "name": "FLUX.1 Kontext [dev]",
         "value": 941,
         "ci": 4,
-        "note": "214162 votos"
+        "note": "214109 votos"
       },
       {
         "open": true,
@@ -7111,7 +7119,7 @@
         "name": "BAGEL",
         "value": 897,
         "ci": 6,
-        "note": "12301 votos"
+        "note": "12293 votos"
       }
     ],
     "arena:image_edit": [
@@ -7119,9 +7127,9 @@
         "open": false,
         "org": "openai",
         "name": "GPT-Image-2.5 Sunburst",
-        "value": 1518,
+        "value": 1517,
         "ci": 4,
-        "note": "211894 votos"
+        "note": "221933 votos"
       },
       {
         "open": false,
@@ -7129,31 +7137,39 @@
         "name": "GPT-Image-2.5 Flare",
         "value": 1485,
         "ci": 4,
-        "note": "208900 votos"
+        "note": "218682 votos"
       },
       {
         "open": false,
         "org": "openai",
         "name": "GPT-Image-2.6 Sunburst (Medium)",
-        "value": 1480,
+        "value": 1481,
         "ci": 5,
-        "note": "90496 votos"
+        "note": "100520 votos"
+      },
+      {
+        "open": false,
+        "org": "alibaba",
+        "name": "Qwen-Image-3.5",
+        "value": 1481,
+        "ci": 12,
+        "note": "4537 votos"
       },
       {
         "open": false,
         "org": "microsoft-ai",
         "name": "MAI-Image-2.7",
-        "value": 1475,
+        "value": 1476,
         "ci": 6,
-        "note": "37877 votos"
+        "note": "46313 votos"
       },
       {
         "open": false,
         "org": "google",
         "name": "Gemini Nano Banana 3",
-        "value": 1471,
-        "ci": 7,
-        "note": "23013 votos"
+        "value": 1470,
+        "ci": 6,
+        "note": "47329 votos"
       },
       {
         "open": false,
@@ -7161,23 +7177,23 @@
         "name": "GPT-Image-2 (Medium)",
         "value": 1460,
         "ci": 3,
-        "note": "426604 votos"
-      },
-      {
-        "open": false,
-        "org": "meta",
-        "name": "Muse Image 2",
-        "value": 1459,
-        "ci": 7,
-        "note": "10485 votos"
+        "note": "431737 votos"
       },
       {
         "open": false,
         "org": "openai",
         "name": "GPT-Image-2.6 Flare (Medium)",
-        "value": 1455,
+        "value": 1457,
         "ci": 5,
-        "note": "89526 votos"
+        "note": "99619 votos"
+      },
+      {
+        "open": false,
+        "org": "meta",
+        "name": "Muse Image 2",
+        "value": 1451,
+        "ci": 7,
+        "note": "26173 votos"
       },
       {
         "open": false,
@@ -7185,7 +7201,7 @@
         "name": "Grok Imagine Image 2.0",
         "value": 1438,
         "ci": 6,
-        "note": "33755 votos"
+        "note": "33707 votos"
       },
       {
         "open": false,
@@ -7193,15 +7209,15 @@
         "name": "MAI-Image-2.6",
         "value": 1427,
         "ci": 5,
-        "note": "82419 votos"
+        "note": "82311 votos"
       },
       {
         "open": false,
         "org": "bytedance",
         "name": "Seedream 5.5",
-        "value": 1420,
-        "ci": 6,
-        "note": "67429 votos"
+        "value": 1419,
+        "ci": 5,
+        "note": "92149 votos"
       },
       {
         "open": false,
@@ -7209,15 +7225,15 @@
         "name": "Grok Imagine Image 2.0 (20260801)",
         "value": 1419,
         "ci": 4,
-        "note": "220014 votos"
+        "note": "243818 votos"
       },
       {
         "open": false,
         "org": "google",
         "name": "Gemini Nano Banana 2.1",
-        "value": 1416,
+        "value": 1417,
         "ci": 3,
-        "note": "318912 votos"
+        "note": "408270 votos"
       },
       {
         "open": false,
@@ -7225,7 +7241,7 @@
         "name": "Krea 3 Ultra",
         "value": 1411,
         "ci": 12,
-        "note": "2621 votos"
+        "note": "2620 votos"
       },
       {
         "open": false,
@@ -7233,7 +7249,7 @@
         "name": "MAI-Image-2.5",
         "value": 1400,
         "ci": 4,
-        "note": "183016 votos"
+        "note": "182878 votos"
       },
       {
         "open": false,
@@ -7241,7 +7257,7 @@
         "name": "Muse Image",
         "value": 1399,
         "ci": 3,
-        "note": "259365 votos"
+        "note": "272425 votos"
       },
       {
         "open": false,
@@ -7249,15 +7265,15 @@
         "name": "Seedream 5.0 Pro",
         "value": 1392,
         "ci": 3,
-        "note": "431450 votos"
+        "note": "454728 votos"
       },
       {
         "open": false,
         "org": "xai",
         "name": "Grok Imagine Image (Quality, 20260519)",
-        "value": 1392,
+        "value": 1391,
         "ci": 6,
-        "note": "37094 votos"
+        "note": "37035 votos"
       },
       {
         "open": false,
@@ -7265,7 +7281,7 @@
         "name": "Gemini 3 Pro Image (nano-banana-pro, 2K)",
         "value": 1391,
         "ci": 3,
-        "note": "681026 votos"
+        "note": "680426 votos"
       },
       {
         "open": false,
@@ -7273,7 +7289,7 @@
         "name": "ChatGPT Image Latest (High Fidelity, 20251216)",
         "value": 1388,
         "ci": 3,
-        "note": "656244 votos"
+        "note": "655729 votos"
       },
       {
         "open": false,
@@ -7281,7 +7297,7 @@
         "name": "Gemini 3.1 Flash Image (nano-banana-2, Web Search)",
         "value": 1387,
         "ci": 3,
-        "note": "267715 votos"
+        "note": "267400 votos"
       },
       {
         "open": false,
@@ -7289,7 +7305,7 @@
         "name": "Gemini 3 Pro Image Preview (nano-banana-pro)",
         "value": 1385,
         "ci": 3,
-        "note": "531901 votos"
+        "note": "531644 votos"
       },
       {
         "open": false,
@@ -7297,7 +7313,7 @@
         "name": "Reve 2.1",
         "value": 1373,
         "ci": 6,
-        "note": "19887 votos"
+        "note": "19868 votos"
       },
       {
         "open": false,
@@ -7305,7 +7321,7 @@
         "name": "GPT-Image-1.5 (High Fidelity)",
         "value": 1367,
         "ci": 3,
-        "note": "680904 votos"
+        "note": "680313 votos"
       },
       {
         "open": true,
@@ -7313,7 +7329,7 @@
         "name": "Qwen-Image-2.1",
         "value": 1363,
         "ci": 6,
-        "note": "37851 votos"
+        "note": "37777 votos"
       },
       {
         "open": false,
@@ -7321,7 +7337,7 @@
         "name": "Reve 2.0",
         "value": 1359,
         "ci": 7,
-        "note": "18577 votos"
+        "note": "18552 votos"
       },
       {
         "open": true,
@@ -7329,15 +7345,15 @@
         "name": "MiniMax H3-Image",
         "value": 1358,
         "ci": 9,
-        "note": "5110 votos"
+        "note": "5082 votos"
       },
       {
         "open": false,
         "org": "ideogram",
         "name": "Ideogram 4.5",
-        "value": 1342,
+        "value": 1340,
         "ci": 4,
-        "note": "186487 votos"
+        "note": "210422 votos"
       },
       {
         "open": false,
@@ -7345,7 +7361,7 @@
         "name": "UNI-1.1 Max",
         "value": 1333,
         "ci": 5,
-        "note": "42082 votos"
+        "note": "42051 votos"
       },
       {
         "open": false,
@@ -7353,7 +7369,7 @@
         "name": "Grok Imagine Image",
         "value": 1328,
         "ci": 2,
-        "note": "967942 votos"
+        "note": "1013388 votos"
       },
       {
         "open": false,
@@ -7361,7 +7377,7 @@
         "name": "UNI-1.1",
         "value": 1317,
         "ci": 3,
-        "note": "298979 votos"
+        "note": "298503 votos"
       },
       {
         "open": false,
@@ -7369,7 +7385,7 @@
         "name": "Gemini 3.1 Flash-Lite Image (nano-banana-2-lite)",
         "value": 1313,
         "ci": 5,
-        "note": "63060 votos"
+        "note": "62978 votos"
       },
       {
         "open": false,
@@ -7377,7 +7393,7 @@
         "name": "Qwen-Image-2.0-Pro (2026-06-22)",
         "value": 1302,
         "ci": 5,
-        "note": "54482 votos"
+        "note": "54431 votos"
       },
       {
         "open": false,
@@ -7385,7 +7401,7 @@
         "name": "Seedream 4.5",
         "value": 1302,
         "ci": 2,
-        "note": "1354999 votos"
+        "note": "1353722 votos"
       },
       {
         "open": false,
@@ -7393,7 +7409,7 @@
         "name": "Wan 2.7 Image Pro",
         "value": 1302,
         "ci": 4,
-        "note": "42901 votos"
+        "note": "42884 votos"
       },
       {
         "open": true,
@@ -7401,7 +7417,7 @@
         "name": "HunyuanImage 3.0 Instruct",
         "value": 1301,
         "ci": 3,
-        "note": "321823 votos"
+        "note": "321557 votos"
       },
       {
         "open": false,
@@ -7409,15 +7425,15 @@
         "name": "Wan 2.7 Image",
         "value": 1301,
         "ci": 4,
-        "note": "43740 votos"
+        "note": "43724 votos"
       },
       {
         "open": false,
         "org": "bytedance",
         "name": "Seedream 5.0 Lite",
-        "value": 1294,
+        "value": 1295,
         "ci": 2,
-        "note": "609799 votos"
+        "note": "633083 votos"
       },
       {
         "open": false,
@@ -7425,7 +7441,7 @@
         "name": "Gemini 2.5 Flash Image Preview (nano-banana)",
         "value": 1292,
         "ci": 2,
-        "note": "11414666 votos"
+        "note": "11412222 votos"
       },
       {
         "open": false,
@@ -7433,7 +7449,7 @@
         "name": "Seedream 4.0 (2K)",
         "value": 1267,
         "ci": 7,
-        "note": "208399 votos"
+        "note": "208247 votos"
       },
       {
         "open": false,
@@ -7441,7 +7457,7 @@
         "name": "FLUX.2 [max]",
         "value": 1262,
         "ci": 3,
-        "note": "366806 votos"
+        "note": "366582 votos"
       },
       {
         "open": false,
@@ -7449,7 +7465,7 @@
         "name": "Reve v1.1",
         "value": 1261,
         "ci": 3,
-        "note": "656661 votos"
+        "note": "656208 votos"
       },
       {
         "open": false,
@@ -7457,7 +7473,7 @@
         "name": "Kling Image O1",
         "value": 1250,
         "ci": 4,
-        "note": "139796 votos"
+        "note": "139713 votos"
       },
       {
         "open": false,
@@ -7465,7 +7481,7 @@
         "name": "FLUX.2 [pro]",
         "value": 1248,
         "ci": 3,
-        "note": "668528 votos"
+        "note": "667808 votos"
       },
       {
         "open": true,
@@ -7473,7 +7489,7 @@
         "name": "Qwen-Image-Edit",
         "value": 1241,
         "ci": 3,
-        "note": "1998038 votos"
+        "note": "1997054 votos"
       },
       {
         "open": false,
@@ -7481,7 +7497,7 @@
         "name": "Reve v1",
         "value": 1235,
         "ci": 5,
-        "note": "390597 votos"
+        "note": "390508 votos"
       },
       {
         "open": true,
@@ -7489,7 +7505,7 @@
         "name": "Qwen-Image-Edit (2511)",
         "value": 1233,
         "ci": 3,
-        "note": "471092 votos"
+        "note": "470716 votos"
       },
       {
         "open": false,
@@ -7497,7 +7513,7 @@
         "name": "Wan 2.6 Image",
         "value": 1231,
         "ci": 3,
-        "note": "707109 votos"
+        "note": "706469 votos"
       },
       {
         "open": false,
@@ -7505,7 +7521,7 @@
         "name": "FLUX.2 [flex]",
         "value": 1224,
         "ci": 3,
-        "note": "432846 votos"
+        "note": "432555 votos"
       },
       {
         "open": true,
@@ -7513,7 +7529,7 @@
         "name": "FLUX.2 [klein] 9B",
         "value": 1224,
         "ci": 3,
-        "note": "527434 votos"
+        "note": "527114 votos"
       },
       {
         "open": true,
@@ -7521,7 +7537,7 @@
         "name": "FLUX.2 [dev]",
         "value": 1224,
         "ci": 4,
-        "note": "246979 votos"
+        "note": "246789 votos"
       },
       {
         "open": false,
@@ -7529,7 +7545,7 @@
         "name": "Seedream 4.0 (High Res, fal)",
         "value": 1216,
         "ci": 3,
-        "note": "1210144 votos"
+        "note": "1209524 votos"
       },
       {
         "open": false,
@@ -7537,7 +7553,7 @@
         "name": "P-Image-Edit",
         "value": 1210,
         "ci": 3,
-        "note": "350851 votos"
+        "note": "350567 votos"
       },
       {
         "open": false,
@@ -7545,7 +7561,7 @@
         "name": "Seedream 4.0 (fal)",
         "value": 1209,
         "ci": 6,
-        "note": "151393 votos"
+        "note": "151358 votos"
       },
       {
         "open": false,
@@ -7553,7 +7569,7 @@
         "name": "Reve v1.1 Fast",
         "value": 1207,
         "ci": 3,
-        "note": "540345 votos"
+        "note": "539973 votos"
       },
       {
         "open": false,
@@ -7561,7 +7577,7 @@
         "name": "Reve Edit Fast",
         "value": 1198,
         "ci": 4,
-        "note": "227141 votos"
+        "note": "227077 votos"
       },
       {
         "open": true,
@@ -7569,7 +7585,7 @@
         "name": "FLUX.2 [klein] 4B",
         "value": 1187,
         "ci": 3,
-        "note": "528225 votos"
+        "note": "527931 votos"
       },
       {
         "open": false,
@@ -7577,7 +7593,7 @@
         "name": "FLUX.1 Kontext [max]",
         "value": 1182,
         "ci": 3,
-        "note": "390738 votos"
+        "note": "390676 votos"
       },
       {
         "open": false,
@@ -7585,7 +7601,7 @@
         "name": "Wan 2.5 Preview",
         "value": 1180,
         "ci": 3,
-        "note": "698602 votos"
+        "note": "698061 votos"
       },
       {
         "open": false,
@@ -7593,7 +7609,7 @@
         "name": "FLUX.1 Kontext [pro]",
         "value": 1177,
         "ci": 3,
-        "note": "6388284 votos"
+        "note": "6387433 votos"
       },
       {
         "open": true,
@@ -7601,7 +7617,7 @@
         "name": "FLUX.1 Kontext [dev]",
         "value": 1150,
         "ci": 4,
-        "note": "3629702 votos"
+        "note": "3629124 votos"
       },
       {
         "open": false,
@@ -7609,7 +7625,7 @@
         "name": "SeedEdit 3.0",
         "value": 1139,
         "ci": 4,
-        "note": "4911021 votos"
+        "note": "4910445 votos"
       },
       {
         "open": false,
@@ -7617,7 +7633,7 @@
         "name": "GPT-Image-1",
         "value": 1139,
         "ci": 3,
-        "note": "2856694 votos"
+        "note": "2856184 votos"
       },
       {
         "open": false,
@@ -7625,7 +7641,7 @@
         "name": "GPT-Image-1 mini",
         "value": 1124,
         "ci": 3,
-        "note": "671082 votos"
+        "note": "670758 votos"
       },
       {
         "open": false,
@@ -7633,15 +7649,15 @@
         "name": "Gemini 2.0 Flash Preview Image Generation",
         "value": 1082,
         "ci": 2,
-        "note": "4932875 votos"
+        "note": "4932320 votos"
       },
       {
         "open": true,
         "org": "bytedance",
         "name": "BAGEL",
-        "value": 1027,
+        "value": 1026,
         "ci": 6,
-        "note": "13486 votos"
+        "note": "13482 votos"
       },
       {
         "open": true,
@@ -7649,7 +7665,7 @@
         "name": "Step1X-Edit",
         "value": 996,
         "ci": 5,
-        "note": "155338 votos"
+        "note": "155327 votos"
       }
     ],
     "arena:text_to_video": [
